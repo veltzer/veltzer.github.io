@@ -43,6 +43,7 @@ Atrahasis
 Aurelian
 AuthUserFile
 Autosuspend
+Aviv
 Axelrod's
 BCE
 Backticks
@@ -148,6 +149,7 @@ EconStor
 Edom
 Ehrman
 Ehud
+Eilat
 Eliezer
 Elon
 Elyon
