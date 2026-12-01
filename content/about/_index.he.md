@@ -71,7 +71,7 @@ title = "אודות מארק ולצר"
 * [goodreads](https://www.goodreads.com/user/show/34371877-mark-veltzer)
 * [imdb](https://www.imdb.com/user/ur0872999)
 
-נראה שאני אחד מהמתכנתים המובילים בגיטהאב מישראל -> [משתמשי הגיטהאב המובילים בישראל](https://github.com/gayanvoice/top-github-users/blob/main/markdown/public_contributions/israel.md)
+נראה שאני אחד מהמתכנתים המובילים בגיטהאב מישראל -> [משתמשי הגיטהאב המובילים בישראל](https://veltzer.org/gh-stats/)
 
 [<img src="https://github-readme-stats.vercel.app/api?username=veltzer" alt="GitHub stats" width="450" height="195" loading="lazy" decoding="async">](https://github.com/anuraghazra/github-readme-stats)
 

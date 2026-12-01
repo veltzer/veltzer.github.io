@@ -73,7 +73,7 @@ Various profiles of mine
 * [goodreads](https://www.goodreads.com/user/show/34371877-mark-veltzer)
 * [imdb](https://www.imdb.com/user/ur0872999)
 
-It seems like I'm one of the leading github commiters from Israel -> [top GitHub users in Israel](https://github.com/gayanvoice/top-github-users/blob/main/markdown/public_contributions/israel.md)
+It seems like I'm one of the leading github commiters from Israel -> [top GitHub users in Israel](https://veltzer.org/gh-stats/)
 
 [<img src="https://github-readme-stats.vercel.app/api?username=veltzer" alt="GitHub stats" width="450" height="195" loading="lazy" decoding="async">](https://github.com/anuraghazra/github-readme-stats)
 
