@@ -73,8 +73,6 @@ title = "אודות מארק ולצר"
 
 נראה שאני אחד מהמתכנתים המובילים בגיטהאב מישראל -> [משתמשי הגיטהאב המובילים בישראל](https://veltzer.org/gh-stats/)
 
-<img src="https://github-readme-stats.vercel.app/api?username=veltzer" alt="GitHub stats" width="450" height="195" loading="lazy" decoding="async">
-
 ### <img src="https://komarev.com/ghpvc/?username=veltzer" alt="Profile view counter" height="20" loading="lazy" decoding="async">
 
 <!-- END generated profiles -->

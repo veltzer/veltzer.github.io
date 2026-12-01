@@ -44,13 +44,6 @@ extras:
     link_text_he: "משתמשי הגיטהאב המובילים בישראל"
     link_text_ru: "ведущие пользователи GitHub в Израиле"
     url: "https://veltzer.org/gh-stats/"
-  - id: stats
-    badge_alt: "GitHub stats"
-    badge_url: "https://github-readme-stats.vercel.app/api?username=veltzer"
-    # The size the service draws the card at. With it the site reserves the
-    # space and loads the card lazily (gen_profiles.py); the service is slow.
-    badge_width: 450
-    badge_height: 195
   - id: viewcounter
     # Rendered as a heading on the GitHub profile, matching how it has always
     # appeared there. The comment above it in README.md.in explains the link.
