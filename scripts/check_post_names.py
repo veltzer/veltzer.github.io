@@ -28,13 +28,13 @@ from pathlib import Path
 
 MAX_WORDS = 4
 SLUG = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
-NAME = re.compile(r"(?P<stem>.+)\.(?P<lang>en|he|ru)\.md")
+NAME = re.compile(r"(?P<stem>.+)\.(?P<lang>en|he|ru|fr)\.md")
 
 
 def problems(path: Path) -> list[str]:
     name = NAME.fullmatch(path.name)
     if name is None:
-        return ["the file name does not end in .en.md, .he.md or .ru.md"]
+        return ["the file name does not end in .en.md, .he.md, .ru.md or .fr.md"]
     parts = path.read_text(encoding="utf-8").split("+++")
     if len(parts) < 3 or parts[0].strip():
         return ["no TOML front matter between +++ lines"]

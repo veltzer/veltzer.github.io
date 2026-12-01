@@ -8,14 +8,15 @@ Targets:
   static/images/og/card-en.jpg
   static/images/og/card-he.jpg
   static/images/og/card-ru.jpg
+  static/images/og/card-fr.jpg
 
 Each card is the author's portrait in a circle, the name and the line under
 it, taken from home_title in i18n/<lang>.toml so the card says what the home
 page says, all centred inside the middle square of the card: a small preview
 shows only that square, so it has to be a whole picture by itself. The site's
 logo (make_logo.py) and veltzer.org stand in the corners outside it, as on
-the per-post cards (doc/SHARE_CARDS.md has the decisions behind them). English is set in Outfit, the site's heading font from the
-shared-themes submodule; Hebrew and Russian in Liberation Sans, which has the
+the per-post cards (doc/SHARE_CARDS.md has the decisions behind them). English and French are set in Outfit, the site's heading font
+from the shared-themes submodule; Hebrew and Russian in Liberation Sans, which has the
 Hebrew and Cyrillic letters Outfit lacks and the comma Noto Sans Hebrew lacks
 (Pillow does no font fallback). Hebrew is laid out right to left (Pillow
 needs libraqm).
@@ -49,8 +50,10 @@ LIBERATION_LIGHT = Path("/usr/share/fonts/truetype/liberation/LiberationSans-Reg
 PORTRAIT = REPO_ROOT / "static" / "images" / "mark-veltzer.jpg"
 
 # The languages of the site, and the ones written right to left.
-LANGUAGES = ("en", "he", "ru")
+LANGUAGES = ("en", "he", "ru", "fr")
 RTL = ("he",)
+# The languages Outfit has every letter of; the others are set in Liberation.
+LATIN = ("en", "fr")
 
 WIDTH, HEIGHT = 1200, 630
 # The default light theme's accent (shared-themes/themes.yaml), which is
@@ -94,7 +97,7 @@ def home_title(lang: str):
 
 def fonts(lang: str) -> tuple[Path, Path]:
     """The bold and light faces a language's text is set in."""
-    if lang == "en":
+    if lang in LATIN:
         return OUTFIT, OUTFIT_LIGHT
     return LIBERATION, LIBERATION_LIGHT
 

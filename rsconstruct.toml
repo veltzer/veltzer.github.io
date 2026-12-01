@@ -55,7 +55,7 @@ src_dirs = ["content/blog"]
 src_extensions = [".md"]
 # src_exclude_paths, not src_exclude_files: the latter takes bare file names,
 # so with paths it excluded nothing and the two index files got cards.
-src_exclude_paths = ["content/blog/_index.en.md", "content/blog/_index.he.md", "content/blog/_index.ru.md"]
+src_exclude_paths = ["content/blog/_index.en.md", "content/blog/_index.he.md", "content/blog/_index.ru.md", "content/blog/_index.fr.md"]
 output_dir = "_site/images/og"
 output_extension = "jpg"
 # The two Outfit files are the fonts the cards are set in (make_og_images.py).
@@ -65,6 +65,7 @@ dep_inputs = [
     "i18n/en.toml",
     "i18n/he.toml",
     "i18n/ru.toml",
+    "i18n/fr.toml",
     "shared/shared-themes/fonts/Outfit-Bold.ttf",
     "shared/shared-themes/fonts/Outfit-Light.ttf",
     # The author's portrait, drawn on every card.
@@ -125,6 +126,7 @@ dep_inputs = [
     "content/about/_index.en.md",
     "content/about/_index.he.md",
     "content/about/_index.ru.md",
+    "content/about/_index.fr.md",
     "data/identity.toml",
 ]
 
@@ -145,7 +147,7 @@ input_globs = ["content/blog/*.md"]
 output_files = ["out/export_posts_for_ai/ok"]
 
 [processor.checker.taplo]
-src_files = [".ruff.toml", ".rumdl.content.toml", ".rumdl.toml", "data/identity.toml", "i18n/en.toml", "i18n/he.toml", "i18n/ru.toml", "pyproject.toml", "rsconstruct.toml", "rssite.toml"]
+src_files = [".ruff.toml", ".rumdl.content.toml", ".rumdl.toml", "data/identity.toml", "i18n/en.toml", "i18n/he.toml", "i18n/ru.toml", "i18n/fr.toml", "pyproject.toml", "rsconstruct.toml", "rssite.toml"]
 
 # The committed JSON: the lookup caches the data checks read and the search's
 # word lists. static/vendor is not ours, and .oxlintrc.json is JSON with
@@ -194,7 +196,7 @@ src_exclude_dirs = ["vendor"]
 command = "scripts/check_post_names.py"
 src_dirs = ["content/blog"]
 src_extensions = [".md"]
-src_exclude_paths = ["content/blog/_index.en.md", "content/blog/_index.he.md", "content/blog/_index.ru.md"]
+src_exclude_paths = ["content/blog/_index.en.md", "content/blog/_index.he.md", "content/blog/_index.ru.md", "content/blog/_index.fr.md"]
 batch = true
 # What a Hebrew reader is handed outside the pages is Hebrew: the feeds and
 # the share cards. Three instances of one script (see it for the rules): the

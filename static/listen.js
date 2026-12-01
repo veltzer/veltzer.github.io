@@ -29,7 +29,7 @@
     if (!player || !body || !synth || typeof SpeechSynthesisUtterance === 'undefined') return;
 
     const lang = document.documentElement.lang;
-    const locales = { en: 'en-US', he: 'he-IL', ru: 'ru-RU' };
+    const locales = { en: 'en-US', he: 'he-IL', ru: 'ru-RU', fr: 'fr-FR' };
     const playButton = document.getElementById('listen-play');
     const stopButton = document.getElementById('listen-stop');
     const rateSelect = document.getElementById('listen-rate');

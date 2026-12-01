@@ -62,7 +62,7 @@
 <script>
   // Send returning readers straight to the language they last used, but only
   // when they arrive at the root with no explicit choice -- a link to /en/,
-  // /he/ or /ru/ is always honoured because this page never runs for those.
+  // /he/, /ru/ or /fr/ is always honoured because this page never runs for those.
   try {
     var last = localStorage.getItem("veltzer-site-lang");
     var known = [{% for entry in languages %}"{{ entry.code }}"{% if not loop.last %}, {% endif %}{% endfor %}];

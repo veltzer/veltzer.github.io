@@ -37,14 +37,14 @@ which records the traps that outlived the migration.
 
 ## Directory Structure
 
-- `rssite.toml` — the site config: `base_url`, the three `[[languages]]` (en, he, ru) (every
+- `rssite.toml` — the site config: `base_url`, the four `[[languages]]` (en, he, ru, fr) (every
   language is explicit, there is no default; English is only the `fallback_language`
   for the root redirect and the global 404), the `tags` taxonomy (its translations
   inferred from the posts), the `[[publish]]` entry that serves the shared-themes files, and `[extra.nav]`
   which drives the header navigation. Every key is known to the generator; an unknown
   one fails the build
-- `i18n/` — `en.toml`, `he.toml` and `ru.toml`, the strings `trans()` returns plus
-  the Hebrew and Russian month names the `date` filter uses
+- `i18n/` — `en.toml`, `he.toml`, `ru.toml` and `fr.toml`, the strings `trans()`
+  returns plus the Hebrew, Russian and French month names the `date` filter uses
 - `content/` — all page and post source
     - `content/blog/<date>-<slug>.en.md` — blog posts, flat (no `YYYY/MM/` nesting),
   sorted by their date prefix. TOML front matter between `+++` lines: `title`,
@@ -205,9 +205,10 @@ tags = ["religion", "philosophy", "ethics"]
   English file. Copy `date` and `slug` verbatim from the English file — they are
   shared keys, and the name check fails on a mismatch.
   Translate the `title`, the `description` and the `tags` (see below); `scripts/check_hebrew.py`
-  fails the build when one is left in English. Add the `.ru.md` the same way
-  (nothing checks its text for leftover English yet). Do not add a `lang` key;
-  rssite reads it from the suffix (`.en` / `.he` / `.ru`; a file with neither is an error).
+  fails the build when one is left in English. Add the `.ru.md` and the `.fr.md`
+  the same way (nothing checks their text for leftover English yet). Do not add a
+  `lang` key; rssite reads it from the suffix (`.en` / `.he` / `.ru` / `.fr`; a file
+  with none of them is an error).
   The language switcher renders itself from the `translations` rssite hands every
   template, so never hand-write cross-links between a post and its translation.
 - **Post slugs are shared between languages, deliberately.** `/en/blog/foo/` and
@@ -225,9 +226,9 @@ tags = ["religion", "philosophy", "ethics"]
   different counterparts, fails the build.
 - Links between posts use the `@/` syntax, resolved against the content root:
   `[text](@/blog/2026-04-28-euthyphro-dilemma.md)`.
-- Every post exists in English, Hebrew and Russian, and the build enforces it:
-  `require_translations = true` in the three `content/blog/_index.*.md` files
-  fails on any post without its `.en.md`, `.he.md` and `.ru.md` siblings. An
+- Every post exists in English, Hebrew, Russian and French, and the build enforces it:
+  `require_translations = true` in the four `content/blog/_index.*.md` files
+  fails on any post without its `.en.md`, `.he.md`, `.ru.md` and `.fr.md` siblings. An
   unpaired post would otherwise lose its language switcher silently, since
   `page.translations` just comes up empty.
 - **Russian is the third language**, translated in full on 2026-11-21: every
@@ -238,6 +239,12 @@ tags = ["religion", "philosophy", "ethics"]
   `scripts/make_word_vectors.py`: the browser computes the post vectors from
   `search.json`. A rerun (all languages) only adds the rare words that some
   post uses and the trimmed vectors lack; it is optional and occasional.
+- **French is the fourth language**, translated in full on 2026-12-01, the same
+  way: every post has a `<date>-<slug>.fr.md`, and a new post needs one too.
+  French tags come from the French glossary in `doc/TRANSLATION.md`. The
+  embeddings release has no French vectors, so the French blog search offers
+  only the full-text and title modes (`templates/blog.html` drops the semantic
+  mode for a language missing from `static/data/vectors/manifest.json`).
 
 ## Coding Conventions
 

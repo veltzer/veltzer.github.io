@@ -8,12 +8,13 @@ $schema: "https://veltzer.github.io/web-schemas/json/any.json"
 #
 #   veltzer/          -> README.md, the GitHub profile page
 #                        (rsconstruct build, scripts/gen_readme.py)
-#   veltzer.github.io -> content/about/_index.{en,he,ru}.md, the site About page
+#   veltzer.github.io -> content/about/_index.{en,he,ru,fr}.md, the site About page
 #                        (scripts/gen_profiles.py)
 #
 # Edit here, never in the generated files. Each group carries an English, a
-# Hebrew and a Russian heading so /he/about/ and /ru/about/ are real translated
-# pages rather than an English list under a translated title.
+# Hebrew, a Russian and a French heading so /he/about/, /ru/about/ and
+# /fr/about/ are real translated pages rather than an English list under a
+# translated title.
 #
 # intro and extras hold the prose and badges that surround the link list. They
 # live here for the same reason the links do: both pages render them, so a
@@ -24,6 +25,7 @@ intro:
   text_en: "Various profiles of mine"
   text_he: "פרופילים שונים שלי"
   text_ru: "Мои профили на разных сайтах"
+  text_fr: "Mes profils sur différents sites"
 
 # Contact line above the link list: the sentence, then a link whose text is
 # link_text. Used to be a gitter badge; that room is gone.
@@ -31,6 +33,7 @@ contact:
   text_en: "To contact me, write to"
   text_he: "ליצירת קשר כתבו אל"
   text_ru: "Чтобы связаться со мной, пишите на"
+  text_fr: "Pour me contacter, écrivez à"
   link_text: "mark.veltzer@gmail.com"
   url: "mailto:mark.veltzer@gmail.com"
 
@@ -40,9 +43,11 @@ extras:
     text_en: "It seems like I'm one of the leading github commiters from Israel ->"
     text_he: "נראה שאני אחד מהמתכנתים המובילים בגיטהאב מישראל ->"
     text_ru: "Похоже, я один из самых активных коммитеров GitHub в Израиле ->"
+    text_fr: "Il semble que je sois l'un des contributeurs GitHub les plus actifs d'Israël ->"
     link_text_en: "top GitHub users in Israel"
     link_text_he: "משתמשי הגיטהאב המובילים בישראל"
     link_text_ru: "ведущие пользователи GitHub в Израиле"
+    link_text_fr: "les principaux utilisateurs de GitHub en Israël"
     url: "https://veltzer.org/gh-stats/"
   - id: viewcounter
     # Rendered as a heading on the GitHub profile, matching how it has always
@@ -58,6 +63,7 @@ groups:
     title_en: "Development sites"
     title_he: "אתרי פיתוח"
     title_ru: "Сайты для разработчиков"
+    title_fr: "Sites de développement"
     items:
       - name: "github.com"
         url: "https://github.com/veltzer"
@@ -74,6 +80,7 @@ groups:
     title_en: "Learning sites with profiles"
     title_he: "אתרי לימוד עם פרופיל"
     title_ru: "Учебные сайты с профилем"
+    title_fr: "Sites d'apprentissage avec profil"
     items:
       - name: "duolingo"
         url: "https://www.duolingo.com/profile/mark.veltzer"
@@ -98,6 +105,7 @@ groups:
     title_en: "Learning sites I use that have no profiles"
     title_he: "אתרי לימוד שאני משתמש בהם ללא פרופיל"
     title_ru: "Учебные сайты, которыми я пользуюсь, без профиля"
+    title_fr: "Sites d'apprentissage que j'utilise, sans profil"
     items:
       - name: "brilliant"
         url: "https://brilliant.org"
@@ -116,6 +124,7 @@ groups:
     title_en: "Touch typing"
     title_he: "הקלדה עיוורת"
     title_ru: "Слепая печать"
+    title_fr: "Dactylographie"
     items:
       - name: "ratatype"
         url: "https://www.ratatype.com/u4784203"
@@ -141,6 +150,7 @@ groups:
     title_en: "Trove sites with profiles"
     title_he: "אתרי אוספים עם פרופיל"
     title_ru: "Сайты-коллекции с профилем"
+    title_fr: "Sites de collections avec profil"
     items:
       - name: "goodreads"
         url: "https://www.goodreads.com/user/show/34371877-mark-veltzer"

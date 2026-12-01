@@ -1,4 +1,4 @@
-# Translation (Hebrew and Russian)
+# Translation (Hebrew, Russian and French)
 
 The state of the Hebrew version of the site: what is translated, how, and what
 is deliberately left in English. Written 2026-11-08, after the footer, the
@@ -153,3 +153,58 @@ citations (`בראשית א, כז`). Dates, slugs, tags, headings, links and cod
 blocks were left as they were, and a comparison with the previous commit
 confirmed it. Where the English itself is wrong or unclear, the translation
 follows the evident meaning; the English posts were not touched.
+
+## French (2026-12-01)
+
+French is the fourth language of the site, added and translated in full on
+2026-12-01: every post has its `.fr.md`, translated from the English
+original by parallel agents, ten posts each, and `require_translations`
+demands it of every new post. Around the posts, as for Russian:
+`i18n/fr.toml` (every key, with the lower-case French month names), the
+section pages, the About page (the `_fr` fields of `profiles.yaml`) and the
+site-wide share card `card-fr.jpg`, set in Outfit like the English one,
+since Outfit has the French letters.
+
+The semantic search has no French: the embeddings release
+(`veltzer/embeddings`) has no French vectors, so `templates/blog.html` offers
+the French blog only the full-text and title modes and starts it in the
+first of them. Adding French to that repo's release and running
+`make_word_vectors.py --languages fr` brings the mode back with no template
+change. Not done either, as for Russian: no aspell spellcheck for French and
+no check for leftover English in French posts.
+
+### French tag glossary
+
+As with Russian, tags pair by position across all four languages, so an
+English tag always becomes the same French tag:
+
+| en               | fr                     | en           | fr                   |
+| ---------------- | ---------------------- | ------------ | -------------------- |
+| politics         | politique              | religion     | religion             |
+| philosophy       | philosophie            | epistemology | épistémologie        |
+| direct-democracy | démocratie-directe     | opinion      | opinion              |
+| history          | histoire               | science      | science              |
+| culture          | culture                | psychology   | psychologie          |
+| ethics           | éthique                | economics    | économie             |
+| statistics       | statistiques           | atheism      | athéisme             |
+| programming      | programmation          | bible        | bible                |
+| game-theory      | théorie-des-jeux       | finance      | finance              |
+| education        | éducation              | technology   | technologie          |
+| neuroscience     | neurosciences          | security     | sécurité             |
+| israel           | israël                 | command-line | ligne-de-commande    |
+| law              | droit                  | media        | médias               |
+| sysadmin         | administration-système | probability  | probabilités         |
+| open-source      | logiciel-libre         | music        | musique              |
+| self-hosting     | auto-hébergement       | hardware     | matériel             |
+| markets          | marchés                | reference    | référence            |
+| literature       | littérature            | video        | vidéo                |
+| audio            | audio                  | climate      | climat               |
+| blogging         | blogue                 | browser      | navigateur           |
+| archaeology      | archéologie            | database     | bases-de-données     |
+| theory           | théorie                | embedded     | systèmes-embarqués   |
+| performance      | performance            | filesystem   | systèmes-de-fichiers |
+| memory           | mémoire                | fiction      | fiction              |
+| documentation    | documentation          | keyboard     | clavier              |
+| debugging        | débogage               | hebrew       | hébreu               |
+
+Product names stay as they are, as in Russian.

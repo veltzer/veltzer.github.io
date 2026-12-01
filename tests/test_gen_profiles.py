@@ -16,7 +16,7 @@ if TYPE_CHECKING:
 @pytest.fixture(name="repo")
 def fixture_repo(tmp_path: Path, monkeypatch: pytest.MonkeyPatch):
     """Copies of the real source and targets, with the script pointed at them."""
-    for name in ("ABOUT_EN", "ABOUT_HE", "ABOUT_RU", "IDENTITY"):
+    for name in ("ABOUT_EN", "ABOUT_HE", "ABOUT_RU", "ABOUT_FR", "IDENTITY"):
         real = getattr(gen_profiles, name)
         copy = tmp_path / real.name.replace("_index", f"_index_{name}")
         shutil.copy(real, copy)

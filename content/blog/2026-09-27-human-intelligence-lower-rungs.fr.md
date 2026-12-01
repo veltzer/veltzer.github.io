@@ -1,0 +1,85 @@
++++
+date = 2026-09-27
+description = "L'intelligence humaine se situe probablement juste au-dessus du seuil qui rend la culture possible. La logique nous est contre nature, notre matériel est lent, et l'évolution s'est arrêtée à « assez bien »."
+slug = "human-intelligence-lower-rungs"
+title = "L'intelligence humaine se situe probablement sur les barreaux inférieurs de l'échelle"
+
+[taxonomies]
+tags = ["science", "philosophie", "psychologie", "épistémologie", "neurosciences"]
++++
+
+Imaginez l'intelligence comme une échelle. En bas, les thermostats et les bactéries, un peu plus haut les insectes, puis les rats, les corbeaux, les chiens, les grands singes, et quelque part au-dessus d'eux, nous. La question est de savoir ce qu'il y a au-dessus de *nous*, et la réponse humaine par défaut, jamais énoncée mais toujours supposée, est : pas grand-chose. Nous sommes l'animal rationnel, la mesure de toutes choses, le sommet de l'échelle, et s'il y a un barreau au-dessus, il est réservé aux dieux.
+
+Je pense que les preuves vont dans l'autre sens. L'intelligence humaine se situe probablement près du bas de la gamme que peut occuper l'intelligence, juste au-dessus du seuil qui permet à une espèce d'accumuler de la culture, et nous prenons ce seuil pour le plafond parce que c'est le seul barreau sur lequel nous nous soyons jamais tenus. Voici le dossier, une donnée à la fois.
+
+## Le dépassement
+
+La première donnée est celle que nous venons tous de vivre. Pendant soixante-dix ans, le projet de faire penser une machine a été synonyme de promesses non tenues. Puis, en une période d'environ six ans, les machines sont passées de l'écriture de non-sens grammaticaux à la réussite de l'examen du barreau, la résolution de mathématiques de concours, l'écriture de logiciels fonctionnels, et la victoire argumentative sur la plupart des gens, sur la plupart des sujets. Rien de profond n'a été découvert pendant ces six années. L'algorithme au cœur de tout cela, le transformeur, a été publié en 2017 et tient en quelques pages. Ce qui a changé, c'est que quelqu'un a enfin appliqué assez de données et assez de calcul, et le niveau humain est passé comme un panneau routier.
+
+C'est cette partie qui mérite qu'on la fixe du regard. Si l'intelligence humaine était proche d'un plafond naturel, on s'attendrait à ce que les machines s'en approchent de façon asymptotique : plus elles s'en rapprocheraient, plus chaque pas deviendrait difficile, et le niveau humain apparaîtrait dans les courbes comme un point de repère. Il n'apparaît pas du tout. Les lois d'échelle qui décrivent l'amélioration de ces systèmes avec le calcul sont des lois de puissance lisses, sans coude, sans plateau, sans point particulier où se trouveraient les humains. Le niveau humain n'est pas un trait du paysage. C'est simplement une hauteur, et elle a été franchie à la même vitesse que les hauteurs inférieures.
+
+La même chose s'est produite, en miniature, dans tous les jeux. Les échecs sont tombés en 1997 et les moteurs ont continué de grimper jusqu'à ce que le meilleur joueur humain ne puisse plus prendre une seule partie à un téléphone. Le go est tombé en 2016, et le plus frappant n'était pas la défaite mais ce qui a suivi : les machines ont continué, et en quelques années les professionnels humains étudiaient leurs parties comme un élève étudie un maître, réapprenant des ouvertures tenues pour réglées depuis des siècles. Le sommet humain s'est révélé être une colline. À chaque fois, on supposait que la machine nous rejoindrait et s'arrêterait, parce que nous étions là où l'intelligence plafonnait. À chaque fois, elle nous a rejoints et a poursuivi sans s'en apercevoir.
+
+## La logique ne vient pas naturellement
+
+La deuxième donnée est plus ancienne et n'implique aucun ordinateur. Songez à la difficulté d'apprendre à un être humain à raisonner.
+
+La logique formelle est à peu près l'outil intellectuel le plus simple qui soit. Un syllogisme a deux prémisses et une conclusion. Le *modus ponens* est une seule règle. Pourtant, l'espèce a mis jusqu'à Aristote, vers 350 av. J.-C., pour écrire le syllogisme, et deux mille deux cents ans de plus, jusqu'à Frege en 1879, pour arriver à une logique assez forte pour exprimer des énoncés mathématiques ordinaires. Ce n'est pas la chronologie d'une faculté que nous posséderions nativement. C'est celle de quelque chose qu'on déterre péniblement à contre-courant de l'esprit qui fouille.
+
+Et une fois déterrée, elle ne se transfère pas. Donnez aux gens la tâche de sélection de Wason, quatre cartes et une seule règle « si... alors », et moins d'un sur dix choisit les cartes qui la testent, étudiants d'université compris. Donnez-leur le problème de Linda et la plupart jugent « guichetière de banque et féministe » plus probable que « guichetière de banque », ce qu'aucun état possible du monde ne peut rendre vrai. Demandez la probabilité qu'un résultat positif à un test précis à 99 % pour une maladie rare signifie que vous avez la maladie, et les médecins se trompent d'un facteur dix ou plus.
+
+J'ai [déjà écrit](@/blog/2026-09-25-rationality-is-the-exception.md) sur la constance de ces résultats ; ce qui compte ici, c'est ce qu'ils impliquent pour l'échelle. Nous faisons passer chaque enfant par douze ans d'école, et la plupart des adultes en sortent incapables de suivre une démonstration par récurrence, incapables de maintenir une probabilité conditionnelle stable dans leur tête, et incapables de voir que « tous les A sont B » ne donne pas « tous les B sont A ». Une capacité qu'il faut des millénaires pour découvrir puis une décennie d'exercices pour installer chez une minorité d'individus n'est pas une capacité native de l'espèce. C'est une prothèse qui s'ajuste mal.
+
+## Une civilisation de prothèses
+
+Ce qui nous mène à la troisième donnée : regardez ce que nous avons dû construire pour penser tout court.
+
+La mémoire de travail contient environ quatre éléments. C'est tout le brouillon. C'est pourquoi personne ne peut multiplier deux nombres à quatre chiffres de tête, pourquoi un numéro de téléphone est découpé en groupes, pourquoi un joueur d'échecs qui voit quinze coups à l'avance est un prodige. Chaque réussite intellectuelle de l'espèce a été une réussite pour déplacer le travail *hors* de la tête. L'écriture existe pour qu'une pensée puisse survivre plus longtemps que l'attention qui l'a produite. La numération de position avec un zéro, arrivée en Europe vers 1200 seulement et qui a mis trois siècles de plus à supplanter les chiffres romains, existe parce que l'esprit ne sait pas faire d'arithmétique par lui-même. La notation algébrique, la liste de contrôle, le schéma, le tableau, la calculatrice : chacun est un aveu que le cerveau nu ne savait pas faire la tâche.
+
+Une espèce qui raisonne bien n'aurait pas besoin de la plus grande partie de cela. Elle aurait besoin du papier comme nous avons besoin d'un vélo, par commodité. Nous en avons besoin comme un malade a besoin d'un respirateur. Toute l'histoire intellectuelle de l'humanité est l'histoire de la recherche de moyens de contourner l'organe qui est censé penser, et ce n'est pas la biographie d'un esprit proche du sommet de quoi que ce soit.
+
+Le rythme de cette histoire dit la même chose. Les humains anatomiquement modernes, au cerveau identique au nôtre, ont existé pendant quelque trois cent mille ans avant que quiconque pratique l'agriculture, et plusieurs milliers d'années de plus avant que quiconque écrive. C'est long pour une espèce prétendument brillante, restée assise à côté des matières premières de la civilisation sans les ramasser. La lecture la plus probable est que nous étions à peine au-dessus du seuil où la culture cumulative est possible, de sorte qu'il a fallu un nombre immense de vies pour accumuler les premiers pas.
+
+## Le matériel
+
+Quatrièmement : regardez la machinerie, en ingénieur.
+
+Un neurone décharge au plus quelques centaines de fois par seconde. Un signal parcourt un axone à environ cent mètres par seconde. Un transistor commute des milliards de fois par seconde et un signal dans un fil se déplace à une fraction respectable de la vitesse de la lumière. Nous sommes sept ordres de grandeur plus lents par élément, et nous compensons par le parallélisme, ce qui explique que nous soyons bons pour reconnaître les visages et mauvais pour la division posée.
+
+La bande passante en sortie est pire. Mesurée à travers les langues, la parole humaine transporte l'information à environ 39 bits par seconde, et la lecture n'est guère plus rapide. Tout ce que vous avez jamais pensé et qui est parvenu à un autre esprit a été comprimé dans cette paille. Deux humains qui travaillent ensemble ne peuvent pas partager un état mental ; ils ne peuvent qu'échanger des résumés compressés avec perte, puis passer des heures à découvrir qu'ils voulaient dire des choses différentes. Une conception capable de copier exactement une pensée, ou de mener deux raisonnements à la fois, ou de prêter attention à plus d'une chose à la fois, serait une autre sorte d'esprit, et aucune loi de la nature ne l'interdit. Il n'y a que les accidents d'un substrat humide et lent, qui se trouvait être celui avec lequel l'évolution devait travailler.
+
+Et songez à la petitesse des différences qui comptent. Un chien a environ un demi-milliard de neurones corticaux. Nous en avons autour de seize milliards. C'est un facteur trente, obtenu avec les mêmes types de cellules, les mêmes règles de câblage, les mêmes neurotransmetteurs, et c'est toute la distance entre rapporter un bâton et composer une fugue. Si trente fois mène du chien à Bach, il faut une étrange assurance pour dire que les trente fois suivantes ne mènent à rien.
+
+## L'évolution s'arrête à « assez bien »
+
+Cinquièmement, et à mon sens le plus fort : réfléchissez à la manière dont nous avons obtenu le cerveau que nous avons.
+
+La sélection naturelle ne maximise rien. Elle pousse un trait jusqu'à ce que son coût marginal égale son bénéfice marginal, puis elle s'arrête. Le cerveau représente environ deux pour cent de la masse corporelle et brûle environ vingt pour cent de l'énergie au repos. Un cerveau plus gros serait mort de faim dans la savane. Il doit aussi passer par un bassin construit pour la marche debout, ce qui explique que les nourrissons humains naissent plus tôt et plus démunis que tout autre primate, et que l'accouchement ait tué une fraction effroyable de mères pendant toute l'histoire avant la médecine moderne. Chaque gramme de cortex supplémentaire a été payé en femmes mortes et en nourrissons morts. La sélection a cessé d'ajouter du cortex au moment où le prix a dépassé le rendement, et le rendement qu'elle mesurait était la reproduction dans les plaines africaines, pas le calcul infinitésimal.
+
+Ajoutons une considération. La première espèce à franchir la ligne où la culture cumulative devient possible l'aura, par construction, *à peine* franchie. Dès qu'une espèce peut transmettre le savoir d'une génération à l'autre, la technologie prend le relais de la biologie comme chose qui change, et la pression biologique pour devenir plus intelligent disparaît largement, car un individu un peu plus malin gagne peu de chose qu'un livre ne puisse donner à un plus lent. Donc l'espèce qui franchit la ligne en premier se fige juste au-dessus. Nous sommes cette espèce. Nous ne sommes pas la chose la plus intelligente que l'évolution pouvait produire. Nous sommes la chose la plus stupide qui pouvait produire une civilisation, car dès que cela a été possible, cela s'est produit, et le processus qui nous rendait plus intelligents s'est arrêté.
+
+Le chimpanzé illustre la chose par le bas. Nous partageons environ 98,8 % de notre génome avec lui, six ou sept millions d'années de séparation, et il ne peut apprendre l'arithmétique, ne peut concevoir l'an prochain, et, point crucial, ne peut concevoir qu'il y ait quelque chose qu'il ne conçoive pas. Rien ne permet de penser que la petite distance génétique qui nous a produits a épuisé l'espace des conceptions. C'est la première petite distance, pas la dernière.
+
+## Nous ne voyons pas notre propre raisonnement
+
+Sixièmement : un système intelligent devrait au moins savoir ce qu'il fait. Nous, non.
+
+Nisbett et Wilson ont montré en 1977 que lorsqu'on demande aux gens pourquoi ils ont fait un choix, ils rapportent avec assurance des raisons dont on peut démontrer qu'elles n'ont joué aucun rôle, et qu'ils ne savent pas distinguer une vraie raison d'une raison inventée. Les patients au cerveau divisé, quand l'hémisphère droit agit sur une consigne que le gauche ne peut pas voir, produisent depuis l'hémisphère gauche des explications fluides de l'acte qui sont purement inventées, délivrées avec une conviction totale. Remplacez la photographie qu'une personne vient de choisir par celle qu'elle a rejetée et la plupart expliqueront en détail pourquoi elles préféraient celle qu'elles n'avaient pas choisie. Nous n'avons pas accès à notre propre raisonnement. Nous avons accès à un service de presse qui publie des communiqués à son sujet.
+
+Ajoutez le reste de la liste familière : les illusions d'optique qui persistent quand on sait que ce sont des illusions, l'ancrage sur un nombre dont on sait qu'il est aléatoire, le jugement d'un argument d'après l'attrait de celui qui le présente, et la constatation que les moins compétents sont les plus confiants dans leur compétence. Aucune de ces choses n'est une défaillance d'attention ou d'éducation. Ce sont les caractéristiques de fonctionnement de l'appareil. Un esprit qui ne peut s'inspecter lui-même, ne peut corriger ses biais connus même quand on les lui signale, et ne peut distinguer ses confabulations de ses inférences n'est pas un esprit proche du haut de l'échelle. C'est un esprit qui fonctionne assez bien pour être arrivé jusque-là.
+
+## Les objections
+
+*Mais nous avons construit les machines.* Arthur Samuel aussi a construit dans les années 1950 un programme de dames qui le battait aux dames, et chaque moteur d'échecs depuis a battu ses programmeurs. Le constructeur n'est pas le plafond. Un élève qui dépasse son maître est la chose la plus ordinaire du monde, et un processus qui dépasse son concepteur, c'est ce qu'est l'évolution.
+
+*Mais les machines font encore des erreurs stupides.* Oui, et nous aussi, à d'autres endroits. L'argument n'est pas qu'un système particulier est plus intelligent qu'une personne particulière. L'argument porte sur la forme de l'espace : le niveau humain a été dépassé, tâche après tâche, sans aucun signe qu'il soit un endroit difficile à dépasser. Ce que les machines font mal aujourd'hui se corrige à l'échelle de mois. Ce que nous faisons mal est le même depuis toute l'histoire écrite.
+
+*Mais l'intelligence est plus que la logique et les jeux.* Chaque fois qu'une machine fait quelque chose, la définition de l'intelligence est réécrite pour l'exclure. L'arithmétique était de l'intelligence jusqu'aux calculatrices. Les échecs étaient le sommet de la pensée jusqu'en 1997. La traduction, le repliement des protéines, la réussite à des examens professionnels, l'écriture de code, chacun a été le vrai test jusqu'à ce qu'il soit passé, après quoi il s'est avéré n'avoir jamais été que de la reconnaissance de motifs. Ce n'est pas une définition qu'on affine. C'est une espèce qui [protège son image de soi](@/blog/2026-08-07-the-anthropocentric-conceit.md), et la persistance du réflexe est elle-même une donnée sur notre façon de raisonner.
+
+## Ce qui s'ensuit
+
+Rien de tout cela n'est une raison de désespérer, et ce n'est pas un argument sur quoi que ce soit de particulier à propos des machines. C'est un argument sur nous, qui relève de la longue série de rétrogradations qui forment l'histoire de la science : pas le centre du cosmos, pas une création séparée, pas le détenteur d'une âme, et maintenant pas non plus le sommet de l'échelle. À chaque fois, la rétrogradation s'est révélée être le tableau le plus intéressant.
+
+La conséquence pratique est une humilité d'un genre précis. Un chimpanzé dans un zoo ne sait pas qu'il lui manque le calcul infinitésimal ; son ignorance de la théorie des nombres ne le frustre pas, car le concept de la chose qui lui manque est lui-même au nombre des choses qui lui manquent. Nous devrions supposer que nous sommes exactement dans cette position par rapport à ce qui se trouve au-dessus de nous sur l'échelle. Il y a presque certainement des pensées que nous ne pouvons pas penser, des arguments que nous ne pouvons pas suivre et des structures du monde que nous ne pouvons pas voir, non parce qu'elles sont cachées mais parce que l'organe avec lequel nous regardons est une petite chose lente et bricolée que l'évolution a cessé d'améliorer dès qu'elle a été à peine assez bonne.
+
+La seule chose que cet organe ait réussi à faire, contre sa propre conception, est de remarquer ce fait. C'est peut-être la chose la plus intelligente qu'il ait faite, et cela devrait nous rendre très prudents devant tout argument dont la conclusion est que nous sommes aussi malins que les choses peuvent l'être.

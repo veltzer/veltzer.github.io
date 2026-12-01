@@ -68,9 +68,10 @@ lists differ in length, or a tag that lines up with two different
 counterparts, fails the build. This replaced zola's generated translation
 table and template lookup (`doc/DECISIONS.md`, the rssite migration).
 
-Russian tags come from the fixed glossary in `doc/TRANSLATION.md` ("Tag
-glossary"): an English tag always maps to the same Russian tag, and a new
-English tag gets a glossary entry.
+Russian and French tags come from the fixed glossaries in
+`doc/TRANSLATION.md` ("Tag glossary" and "French tag glossary"): an English
+tag always maps to the same Russian and the same French tag, and a new
+English tag gets an entry in both.
 
 ### Technical names stay Latin
 

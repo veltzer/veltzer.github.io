@@ -19,14 +19,27 @@
     semantic mode scripts/make_word_vectors.py's; the strings travel as data
     attributes so the script needs no translations of its own. The mode
     selector offers search_modes ([extra] in rssite.toml) and is hidden when
-    that names only one. -#}
-{%- set search_modes = config.extra.search_modes %}
+    that names only one. A language the word vectors do not cover (its entry
+    missing from static/data/vectors/manifest.json; French, as the embeddings
+    release has no French) is offered the other modes only, and starts in the
+    first of them when search_mode is the semantic one. -#}
+{%- set vectors = load_data(path="static/data/vectors/manifest.json") %}
+{%- set search_modes = [] %}
+{%- for mode in config.extra.search_modes %}
+{%- if mode != "semantic" or lang in vectors.languages %}
+{%- set_global search_modes = search_modes | concat(with=mode) %}
+{%- endif %}
+{%- endfor %}
+{%- set search_mode = config.extra.search_mode %}
+{%- if search_mode not in search_modes %}{% set search_mode = search_modes | first %}{% endif %}
 <form id="blog-search" class="blog-search" role="search" hidden
       data-index="{{ get_url(path=lang ~ '/search.json') }}"
+      {% if "semantic" in search_modes %}
       data-words="{{ get_url(path='data/vectors/' ~ lang ~ '.words.json') }}"
       data-rows="{{ get_url(path='data/vectors/' ~ lang ~ '.int8') }}"
       data-scale="{{ get_url(path='data/vectors/' ~ lang ~ '.scale.f32') }}"
-      data-mode="{{ config.extra.search_mode }}"
+      {% endif %}
+      data-mode="{{ search_mode }}"
       data-closest="{{ trans(key='search_closest') }}"
       data-unknown="{{ trans(key='search_unknown') }}"
       data-loading="{{ trans(key='search_loading') }}"

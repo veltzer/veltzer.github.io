@@ -12,10 +12,10 @@ author_id = "https://veltzer.org/#person"
 description = "Mark Veltzer – software engineer from Israel. Blog on programming, Linux and philosophy, plus teaching material."
 
 # Every language is explicit and symmetrical: every content file carries a
-# language suffix (post.en.md, post.he.md, post.ru.md) and every language is
-# served under its own prefix (/en/, /he/, /ru/). There is no default language. English is only
-# the fallback for the root redirect and the global 404.html, which a static
-# host cannot negotiate.
+# language suffix (post.en.md, post.he.md, post.ru.md, post.fr.md) and every
+# language is served under its own prefix (/en/, /he/, /ru/, /fr/). There is
+# no default language. English is only the fallback for the root redirect
+# and the global 404.html, which a static host cannot negotiate.
 fallback_language = "en"
 
 [[languages]]
@@ -59,6 +59,20 @@ date_format_long = "%-d %B %Y"
 title = "Личный сайт Марка Вельцера"
 author = "Марк Вельцер"
 description = "Марк Вельцер – инженер-программист из Израиля. Блог о программировании, Linux и философии, а также заметки о книгах и фильмах и учебные материалы."
+generate_feeds = true
+
+# French, the fourth language (2026-12-01). Dates are "2 sept. 2026" in a
+# listing and "2 septembre 2026" in a post header: French writes the month in
+# lower case, and i18n/fr.toml holds the names.
+[[languages]]
+code = "fr"
+name = "Français"
+direction = "ltr"
+locale = "fr_FR"
+date_format = "%-d %b %Y"
+date_format_long = "%-d %B %Y"
+title = "Le site personnel de Mark Veltzer"
+description = "Mark Veltzer – ingénieur logiciel en Israël. Un blog sur la programmation, Linux et la philosophie, et des supports de formation."
 generate_feeds = true
 
 # The one taxonomy. A post and its translation list the same tags in the

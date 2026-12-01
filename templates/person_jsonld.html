@@ -18,8 +18,8 @@
     means "another page for this same person", and claiming audible.com would
     be a false statement about identity.
 
-    `description` is the language's blurb (rssite.toml), so a Hebrew or
-    Russian page describes the person in its language, beside the name as
+    `description` is the language's blurb (rssite.toml), so a Hebrew,
+    Russian or French page describes the person in its language, beside the name as
     that language writes it.
 
     `image` is the portrait the About page shows (static/images/mark-veltzer.jpg),
@@ -37,6 +37,7 @@
   "name": "Марк Вельцер",
   "alternateName": ["Mark Veltzer", "מארק ולצר"],
   {%- else %}
+  {#- English and French write the name the same way. #}
   "name": "Mark Veltzer",
   "alternateName": ["מארק ולצר", "Марк Вельцер"],
   {%- endif %}

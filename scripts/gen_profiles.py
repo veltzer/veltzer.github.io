@@ -8,6 +8,7 @@ Targets:
   content/about/_index.en.md         this site's About page
   content/about/_index.he.md         its Hebrew translation
   content/about/_index.ru.md         its Russian translation
+  content/about/_index.fr.md         its French translation
   data/identity.toml               sameAs URLs for the Person JSON-LD
 
 The same profiles.yaml also drives README.md in the ../veltzer repository, the
@@ -43,6 +44,7 @@ SOURCE = REPO_ROOT / "data" / "profiles.yaml"
 ABOUT_EN = REPO_ROOT / "content" / "about" / "_index.en.md"
 ABOUT_HE = REPO_ROOT / "content" / "about" / "_index.he.md"
 ABOUT_RU = REPO_ROOT / "content" / "about" / "_index.ru.md"
+ABOUT_FR = REPO_ROOT / "content" / "about" / "_index.fr.md"
 IDENTITY = REPO_ROOT / "data" / "identity.toml"
 
 # Groups whose links are identity profiles -- pages that ARE Mark Veltzer
@@ -86,8 +88,8 @@ def render(data: dict[str, Any], lang: str) -> str:
     Contact line, intro, the link list, then the trailing extras -- the same
     order the GitHub profile README uses, from the same source, so the two
     pages show the same thing. Everything here is translated: the site serves
-    /he/about/ and /ru/about/ as real translated pages, not English ones under
-    a translated title.
+    /he/about/, /ru/about/ and /fr/about/ as real translated pages, not
+    English ones under a translated title.
     """
     lines = []
 
@@ -232,6 +234,7 @@ def targets(data: dict[str, Any]):
         (ABOUT_EN, spliced(ABOUT_EN, render(data, "en"))),
         (ABOUT_HE, spliced(ABOUT_HE, render(data, "he"))),
         (ABOUT_RU, spliced(ABOUT_RU, render(data, "ru"))),
+        (ABOUT_FR, spliced(ABOUT_FR, render(data, "fr"))),
         (IDENTITY, render_identity(data)),
     ]
 

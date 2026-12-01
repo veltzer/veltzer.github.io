@@ -630,3 +630,12 @@ hand-maintained workflow, for nothing a committed PDF does not already
 give). What is public is only the generic variant, as a PDF, without the
 phone number. The targeted variants (ai, cloud, embedded, fde, linux) stay
 private and are sent directly.
+
+## French as the fourth language (2026-12-01)
+
+French was added as a full site language and the whole blog translated into
+it in one go, by parallel agents working from the English originals, so
+unlike Russian it never went through a partial state: `require_translations`
+stayed on throughout and the language landed in one commit. The French
+search lacks the semantic mode until the embeddings release has French
+vectors; the details are in `doc/TRANSLATION.md`.
