@@ -20,8 +20,8 @@ MkDocs **стирает** свой выходной каталог (`site_dir`) 
 
 ## Решение
 
-Кладите всё в исходный каталог MkDocs (`docs_dir`). Файлы, не являющиеся
-Markdown, MkDocs копирует как есть.
+Кладите всё в исходный каталог MkDocs (`docs_dir`). Остальные файлы, не Markdown,
+MkDocs копирует как есть.
 
 Мой `mkdocs.yml`:
 
@@ -45,7 +45,7 @@ docs/               # MkDocs output (site_dir) - don't edit manually
 ```
 
 При `mkdocs build` всё из `blog/` оказывается в `docs/`. Файлы Markdown
-отрисовываются с темой. HTML, JS, CSS и прочие файлы копируются без изменений.
+рендерятся с темой оформления. HTML, JS, CSS и прочие файлы копируются без изменений.
 GitHub Pages раздаёт `docs/`.
 
 ## Главное

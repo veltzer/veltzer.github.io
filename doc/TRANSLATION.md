@@ -141,3 +141,15 @@ always become the same Russian tag. A new English tag gets its entry here
 
 Product names stay as they are: linux, windows, ubuntu, debian, wordpress,
 php, perl, mysql, java, git, ux.
+
+## The editing pass of 2026-12-01
+
+Every Hebrew and Russian post was reread against its English original and
+edited in place: mistranslations corrected (about 700 in Hebrew and 470 in
+Russian, as the editors counted them), word-for-word renderings of English
+idiom and syntax recast, terms and names brought to their accepted forms, and
+quotations from Hebrew sources given in the original wording with Hebrew
+citations (`בראשית א, כז`). Dates, slugs, tags, headings, links and code
+blocks were left as they were, and a comparison with the previous commit
+confirmed it. Where the English itself is wrong or unclear, the translation
+follows the evident meaning; the English posts were not touched.
