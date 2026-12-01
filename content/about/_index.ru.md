@@ -75,7 +75,7 @@ title = "О Марке Вельцере"
 
 Похоже, я один из самых активных коммитеров GitHub в Израиле -> [ведущие пользователи GitHub в Израиле](https://veltzer.org/gh-stats/)
 
-[<img src="https://github-readme-stats.vercel.app/api?username=veltzer" alt="GitHub stats" width="450" height="195" loading="lazy" decoding="async">](https://github.com/anuraghazra/github-readme-stats)
+<img src="https://github-readme-stats.vercel.app/api?username=veltzer" alt="GitHub stats" width="450" height="195" loading="lazy" decoding="async">
 
 ### <img src="https://komarev.com/ghpvc/?username=veltzer" alt="Profile view counter" height="20" loading="lazy" decoding="async">
 

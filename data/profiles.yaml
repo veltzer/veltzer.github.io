@@ -51,7 +51,6 @@ extras:
     # space and loads the card lazily (gen_profiles.py); the service is slow.
     badge_width: 450
     badge_height: 195
-    url: "https://github.com/anuraghazra/github-readme-stats"
   - id: viewcounter
     # Rendered as a heading on the GitHub profile, matching how it has always
     # appeared there. The comment above it in README.md.in explains the link.
