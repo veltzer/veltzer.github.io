@@ -92,7 +92,9 @@ which records the traps that outlived the migration.
   `doc/BACKEND_SERVICES.md` is the research on adding dynamic features
   (comments, counters, storage, uploads) to a static site, to read before
   adding any; `doc/SHARE_CARDS.md` is the share cards (`og:image`): the
-  two kinds, their layout, and why every one carries the portrait
+  two kinds, their layout, and why every one carries the portrait;
+  `doc/AUDIO.md` is listening to the posts: the options, why the browser's
+  own voices were chosen, and how the player works
 
 ## Build Commands
 
@@ -301,13 +303,9 @@ tags = ["religion", "philosophy", "ethics"]
   default for a link.
 - Every post page has a read-aloud player (`static/listen.js`, the `#listen`
   block in `templates/page.html`) that speaks the post with the browser's own
-  voices (Web Speech API). Nothing is generated or hosted. It stays hidden
-  unless the browser has a voice for the page's language (Hebrew often has
-  none on desktop), reads one sentence at a time (Chrome drops long
-  utterances), skips code blocks, and pauses by cancelling and repeating the
-  sentence (`pause()` is unreliable on Android). Pre-generated audio files
-  were considered and deferred: ~1.5–3 GB for all three languages is beyond
-  GitHub Pages, so they would need outside hosting.
+  voices (Web Speech API); nothing is generated or hosted. The options
+  considered, why this one, how it works and the upgrade path to
+  pre-generated audio are in `doc/AUDIO.md`.
 - The archive sidebar of `templates/blog.html` reads rssite's `section.page_count`
   and `section.years` (the year archives with their counts). Nothing about it is
   generated or committed.
