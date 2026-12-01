@@ -613,3 +613,20 @@ names it, and `check_indexing.py` takes its quota project from there instead
 of from the gcloud login, whose quota project is shared by everything that
 uses the application-default login. The site no longer touches
 `veltzer-calendar-id` at all.
+
+## The CV is published as a PDF, its source stays private (2026-12-01)
+
+The About page links a CV: `static/cv/mark-veltzer-cv.{en,he}.pdf`, served at
+`/cv/`. The Russian page links the English one. The CV's only source is
+`markdown/cv_generic.{en,he}.md` in the private `../data` repo, and it stays
+there. `scripts/import_cv.py` builds the PDFs from it, without the contact
+section's phone line. It is run by hand and the PDFs are committed, because
+this site's CI cannot read a private repo.
+
+Considered and declined: a public `shared-cv` repo (it would publish the
+sources, their history and every targeted variant, not just one finished
+document); a private one as a submodule (CI would need a deploy key in the
+hand-maintained workflow, for nothing a committed PDF does not already
+give). What is public is only the generic variant, as a PDF, without the
+phone number. The targeted variants (ai, cloud, embedded, fde, linux) stay
+private and are sent directly.

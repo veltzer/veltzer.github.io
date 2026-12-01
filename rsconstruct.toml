@@ -87,6 +87,7 @@ dep_inputs = [
     "scripts/make_post_cards.py",
     # test_logo.py compares make_logo.py with the two committed copies of the logo.
     "scripts/make_logo.py",
+    "scripts/import_cv.py",
     "templates/base.html",
     "static/favicon.svg",
 ]
