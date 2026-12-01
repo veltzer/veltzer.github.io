@@ -274,6 +274,37 @@ h3 { font-size: 1.1rem; margin: 1.8rem 0 0.5rem; }
 .toc summary { cursor: pointer; color: var(--text-secondary); }
 .toc ol { margin: 0.5rem 0 0; padding-inline-start: 1.2rem; }
 .toc ol ol { margin-top: 0.2rem; }
+// The read-aloud player under a post's header, static/listen.js.
+.listen {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0 0 1.5rem;
+  font-size: 0.9rem;
+}
+.listen[hidden],
+.listen [hidden] { display: none; }
+.listen-button,
+.listen-select {
+  background: var(--bg);
+  color: var(--text-primary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xs);
+  padding: 0.3rem 0.7rem;
+  font: inherit;
+  cursor: pointer;
+}
+.listen-button:hover { background: var(--bg-hover); }
+.listen-button:focus-visible,
+.listen-select:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.listen-voice { max-width: 14rem; }
+.listen-progress { color: var(--text-muted); font-variant-numeric: tabular-nums; }
+.listen-current {
+  background: var(--accent-dim);
+  border-radius: var(--radius-xs);
+  box-shadow: 0 0 0 0.25rem var(--accent-dim);
+}
 .post-header {
   border-bottom: 1px solid var(--border-subtle);
   padding-bottom: 1rem;
@@ -593,6 +624,7 @@ th { background: var(--bg-surface); }
     .site-footer,
     .skip-link,
     .toc,
+    .listen,
     .heading-anchor,
     .related-posts,
     .post-nav,

@@ -5,6 +5,10 @@
     description, else the opening text) and uses it for both the meta
     description and og:description. -#}
 
+{% block extra_head %}
+<script src="{{ get_url(path='listen.js') }}" defer></script>
+{% endblock %}
+
 {% block content %}
 <article class="post">
 
@@ -26,6 +30,27 @@
       {%- endif %}
     </p>
   </header>
+
+  {#- Read the post aloud with the browser's own voices, static/listen.js.
+      Hidden until the script finds a voice for the page's language, so a
+      reader without JavaScript or without such a voice never sees it. -#}
+  <div id="listen" class="listen" role="group" aria-label="{{ trans(key="listen_label") }}" hidden
+       data-play="{{ trans(key="listen_play") }}" data-pause="{{ trans(key="listen_pause") }}"
+       data-resume="{{ trans(key="listen_resume") }}">
+    <button type="button" id="listen-play" class="listen-button" aria-pressed="false">{{ trans(key="listen_play") }}</button>
+    <button type="button" id="listen-stop" class="listen-button" hidden>{{ trans(key="listen_stop") }}</button>
+    <label class="visually-hidden" for="listen-rate">{{ trans(key="listen_speed") }}</label>
+    <select id="listen-rate" class="listen-select">
+      <option value="0.75">0.75&times;</option>
+      <option value="1" selected>1&times;</option>
+      <option value="1.25">1.25&times;</option>
+      <option value="1.5">1.5&times;</option>
+      <option value="2">2&times;</option>
+    </select>
+    <label class="visually-hidden" for="listen-voice">{{ trans(key="listen_voice") }}</label>
+    <select id="listen-voice" class="listen-select listen-voice" hidden></select>
+    <span id="listen-progress" class="listen-progress"></span>
+  </div>
 
   {#- A table of contents for the long essays only: six sections or more,
       about one post in five. The typical post has four or five and reads

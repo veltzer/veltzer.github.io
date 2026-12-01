@@ -299,6 +299,15 @@ tags = ["religion", "philosophy", "ethics"]
   `rssite.toml` is the mode a reader starts in, `search_modes` the ones the
   selector beside the box offers (one entry hides it); `?mode=` overrides the
   default for a link.
+- Every post page has a read-aloud player (`static/listen.js`, the `#listen`
+  block in `templates/page.html`) that speaks the post with the browser's own
+  voices (Web Speech API). Nothing is generated or hosted. It stays hidden
+  unless the browser has a voice for the page's language (Hebrew often has
+  none on desktop), reads one sentence at a time (Chrome drops long
+  utterances), skips code blocks, and pauses by cancelling and repeating the
+  sentence (`pause()` is unreliable on Android). Pre-generated audio files
+  were considered and deferred: ~1.5–3 GB for all three languages is beyond
+  GitHub Pages, so they would need outside hosting.
 - The archive sidebar of `templates/blog.html` reads rssite's `section.page_count`
   and `section.years` (the year archives with their counts). Nothing about it is
   generated or committed.
