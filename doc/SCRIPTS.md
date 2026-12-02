@@ -105,7 +105,7 @@ Writes the word vectors behind the blog search's semantic mode into
 [veltzer/embeddings](https://github.com/veltzer/embeddings) (downloaded once
 into `download/embeddings/<tag>/`, 160 MB per language), the 10,000 most
 frequent words plus every word a post uses, as int8 rows with a float32 scale
-per row (~6 MB English, ~11 MB Hebrew). Checks that the release's tokenizer
+per row (~6 MB English, ~11 MB Hebrew and Russian, ~7 MB French). Checks that the release's tokenizer
 version is the one it and `static/blog-search.js` implement. A manual step,
 and the output is committed; the browser builds the post vectors itself, so
 rerun it only for a new release or once new posts have brought many new words.

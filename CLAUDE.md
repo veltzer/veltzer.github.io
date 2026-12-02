@@ -242,9 +242,9 @@ tags = ["religion", "philosophy", "ethics"]
 - **French is the fourth language**, translated in full on 2026-12-01, the same
   way: every post has a `<date>-<slug>.fr.md`, and a new post needs one too.
   French tags come from the French glossary in `doc/TRANSLATION.md`. The
-  embeddings release has no French vectors, so the French blog search offers
-  only the full-text and title modes (`templates/blog.html` drops the semantic
-  mode for a language missing from `static/data/vectors/manifest.json`).
+  semantic search covers French too: French is in the embeddings release
+  since 2026-12-02 (`templates/blog.html` would drop the semantic mode for a
+  language missing from `static/data/vectors/manifest.json`).
 
 ## Coding Conventions
 
@@ -303,7 +303,7 @@ tags = ["religion", "philosophy", "ethics"]
   `full` (the full text too) and `semantic` (posts ranked by meaning, through
   the word vectors in `static/data/vectors/`, which `scripts/make_word_vectors.py`
   trims from the [veltzer/embeddings](https://github.com/veltzer/embeddings)
-  release; a manual step, committed, ~6 MB English and ~11 MB Hebrew, fetched
+  release; a manual step, committed, ~6 MB English, ~11 MB Hebrew and Russian, ~7 MB French, fetched
   only when the semantic mode is used). `search_mode` under `[extra]` in
   `rssite.toml` is the mode a reader starts in, `search_modes` the ones the
   selector beside the box offers (one entry hides it); `?mode=` overrides the

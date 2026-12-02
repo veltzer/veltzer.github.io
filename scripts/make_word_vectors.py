@@ -4,7 +4,7 @@ Write the word vectors the blog's semantic search loads, into
 static/data/vectors/.
 
 The vectors come from the newest release of github.com/veltzer/embeddings:
-fastText trained on Wikipedia, 300 dimensions, English, Hebrew and Russian
+fastText trained on Wikipedia, 300 dimensions, English, Hebrew, Russian and French
 rotated into one shared space. A release holds 200,000 words per language, 160 MB
 gzipped; the browser gets a slice of that: the most frequent --common words
 (what a query is likely to use) plus every word some post of that language
@@ -44,7 +44,7 @@ POSTS = REPO_ROOT / "content" / "blog"
 DEST = REPO_ROOT / "static" / "data" / "vectors"
 CACHE = REPO_ROOT / "download" / "embeddings"
 RELEASES = "https://api.github.com/repos/veltzer/embeddings/releases/latest"
-LANGUAGES = ["en", "he", "ru"]
+LANGUAGES = ["en", "he", "ru", "fr"]
 
 # The release's vectors are keyed by its tokenizer, so this one must be the
 # same: tokenize() in the embeddings repo's scripts/common.py, copied, and

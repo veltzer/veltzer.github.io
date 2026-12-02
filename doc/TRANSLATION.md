@@ -165,12 +165,15 @@ section pages, the About page (the `_fr` fields of `profiles.yaml`) and the
 site-wide share card `card-fr.jpg`, set in Outfit like the English one,
 since Outfit has the French letters.
 
-The semantic search has no French: the embeddings release
-(`veltzer/embeddings`) has no French vectors, so `templates/blog.html` offers
-the French blog only the full-text and title modes and starts it in the
-first of them. Adding French to that repo's release and running
-`make_word_vectors.py --languages fr` brings the mode back with no template
-change. Not done either, as for Russian: no aspell spellcheck for French and
+The semantic search has French since 2026-12-02. The embeddings release
+(`veltzer/embeddings`, tag `20261001`) had no French at first, so for a day
+`templates/blog.html` offered the French blog only the full-text and title
+modes (it still drops the semantic mode for any language missing from
+`static/data/vectors/manifest.json`). French was then trained on the frwiki
+dump of the same date and added to that release (aligned onto English at
+precision@1 0.72, better than Hebrew's 0.56 and Russian's 0.58), and
+`make_word_vectors.py --languages fr` wrote the site's slice: 24,000 words,
+7.6 MB. Not done, as for Russian: no aspell spellcheck for French and
 no check for leftover English in French posts.
 
 ### French tag glossary

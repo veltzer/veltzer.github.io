@@ -20,9 +20,9 @@
     attributes so the script needs no translations of its own. The mode
     selector offers search_modes ([extra] in rssite.toml) and is hidden when
     that names only one. A language the word vectors do not cover (its entry
-    missing from static/data/vectors/manifest.json; French, as the embeddings
-    release has no French) is offered the other modes only, and starts in the
-    first of them when search_mode is the semantic one. -#}
+    missing from static/data/vectors/manifest.json, as French was for a day
+    before the embeddings release had it) is offered the other modes only, and
+    starts in the first of them when search_mode is the semantic one. -#}
 {%- set vectors = load_data(path="static/data/vectors/manifest.json") %}
 {%- set search_modes = [] %}
 {%- for mode in config.extra.search_modes %}

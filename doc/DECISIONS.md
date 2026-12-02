@@ -637,5 +637,5 @@ French was added as a full site language and the whole blog translated into
 it in one go, by parallel agents working from the English originals, so
 unlike Russian it never went through a partial state: `require_translations`
 stayed on throughout and the language landed in one commit. The French
-search lacks the semantic mode until the embeddings release has French
-vectors; the details are in `doc/TRANSLATION.md`.
+search lacked the semantic mode for a day, until French joined the
+embeddings release (2026-12-02); the details are in `doc/TRANSLATION.md`.

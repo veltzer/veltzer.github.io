@@ -16,6 +16,11 @@
       "words": 34862,
       "dim": 300,
       "post_words_missing": 11088
+    },
+    "fr": {
+      "words": 23993,
+      "dim": 300,
+      "post_words_missing": 3066
     }
   }
 }
