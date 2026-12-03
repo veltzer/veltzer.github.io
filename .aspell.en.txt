@@ -1794,6 +1794,7 @@ wellbeing
 wget
 whitespace
 wikipedia
+wokeness
 wordpress
 workaholism
 wp
