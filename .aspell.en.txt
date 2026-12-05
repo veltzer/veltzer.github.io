@@ -1,9 +1,12 @@
 AAC
 Abd
+Abdus
 ABI
 ABSPATH
 ACLs
 AES
+Ahmadi
+Ahmadis
 Amin
 Antiochus
 APCs
@@ -47,6 +50,8 @@ AuthUserFile
 Autosuspend
 Aviv
 Axelrod's
+Aziz
+Bawendi
 BCE
 Backticks
 Bahá'í
@@ -74,6 +79,7 @@ Budish
 Buehler
 Buildroot
 Busybox
+Caltech
 Casagranda
 CBO
 chayah
@@ -186,6 +192,7 @@ Fridman
 Friedrich
 Frontotemporal
 Fyodor
+Gazans
 GPL
 GSSAPIAuthentication
 GTK
@@ -230,6 +237,7 @@ Gyourko
 Gödel
 Gödel's
 Hadassah
+Hamas's
 Hentig
 HFT
 HaPayis
@@ -272,6 +280,7 @@ Invicti
 Invictus
 Irenaeus
 Irgun
+Islamists
 Isra
 Israelites
 Ius
@@ -286,6 +295,7 @@ Judahite
 Judean
 Judeans
 Jürgen
+Kaïs
 KDE
 Kadima
 Kahan
@@ -369,6 +379,7 @@ Moretti
 Morewedge
 Moshik
 Moshik's
+Moungi
 Multisite
 Mundurucu
 Muratorian
@@ -493,6 +504,9 @@ Rothbard
 Rozman
 ruach
 Ruehl
+Saïed
+Salam
+Sancar
 SCO
 Shamir
 SIGSEGV
@@ -610,6 +624,7 @@ Wittgensteinian
 Wykstra
 Xenu
 Xlint
+Yaghi
 Yassin
 YHWH
 Yadin
@@ -621,6 +636,7 @@ Yisra
 Yocto
 Yuval
 Zellig
+Zewail
 Ziva
 Zuckerman
 aac
