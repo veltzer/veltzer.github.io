@@ -48,7 +48,7 @@ extras:
     link_text_he: "משתמשי הגיטהאב המובילים בישראל"
     link_text_ru: "ведущие пользователи GitHub в Израиле"
     link_text_fr: "les principaux utilisateurs de GitHub en Israël"
-    url: "https://veltzer.org/gh-stats/"
+    url: "https://veltzer.org/gh-stats/?user=veltzer"
   - id: viewcounter
     # Rendered as a heading on the GitHub profile, matching how it has always
     # appeared there. The comment above it in README.md.in explains the link.

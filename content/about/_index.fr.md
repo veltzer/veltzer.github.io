@@ -75,7 +75,7 @@ Mes profils sur différents sites
 * [goodreads](https://www.goodreads.com/user/show/34371877-mark-veltzer)
 * [imdb](https://www.imdb.com/user/ur0872999)
 
-Il semble que je sois l'un des contributeurs GitHub les plus actifs d'Israël -> [les principaux utilisateurs de GitHub en Israël](https://veltzer.org/gh-stats/)
+Il semble que je sois l'un des contributeurs GitHub les plus actifs d'Israël -> [les principaux utilisateurs de GitHub en Israël](https://veltzer.org/gh-stats/?user=veltzer)
 
 ### <img src="https://komarev.com/ghpvc/?username=veltzer" alt="Profile view counter" height="20" loading="lazy" decoding="async">
 

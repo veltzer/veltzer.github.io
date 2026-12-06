@@ -71,7 +71,7 @@ title = "אודות מארק ולצר"
 * [goodreads](https://www.goodreads.com/user/show/34371877-mark-veltzer)
 * [imdb](https://www.imdb.com/user/ur0872999)
 
-נראה שאני אחד מהמתכנתים המובילים בגיטהאב מישראל -> [משתמשי הגיטהאב המובילים בישראל](https://veltzer.org/gh-stats/)
+נראה שאני אחד מהמתכנתים המובילים בגיטהאב מישראל -> [משתמשי הגיטהאב המובילים בישראל](https://veltzer.org/gh-stats/?user=veltzer)
 
 ### <img src="https://komarev.com/ghpvc/?username=veltzer" alt="Profile view counter" height="20" loading="lazy" decoding="async">
 
