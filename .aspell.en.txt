@@ -11,6 +11,7 @@ Amin
 Antiochus
 APCs
 APIs
+Aqsa
 ATTR
 AUTOSUSPEND
 Abrahamic
@@ -193,6 +194,7 @@ Friedrich
 Frontotemporal
 Fyodor
 Gazans
+Gemara
 GPL
 GSSAPIAuthentication
 GTK
@@ -310,6 +312,7 @@ Kenites
 KerberosAuthentication
 Keynesians
 Kfar
+Khalil
 Khirbet
 Kool
 Korn
@@ -506,6 +509,7 @@ Rothbard
 Rozman
 ruach
 Ruehl
+Samiha
 Saïed
 Salam
 Sancar
@@ -611,6 +615,7 @@ Vitalism
 von
 Vosoughi
 Wannsee
+waqf
 WAV
 Werner
 WPA
