@@ -182,6 +182,12 @@ src_dirs = ["content"]
 args = ["--config", ".rumdl.content.toml"]
 dep_inputs = [".rumdl.content.toml"]
 
+# spell-check the Markdown that rumdl lints (accepted words: .zspell-words)
+# (content/blog is spell-checked by the aspell scripts below)
+[processor.checker.zspell]
+src_dirs = ["doc"]
+src_files = ["README.md", "CLAUDE.md"]
+
 [processor.checker.duplicate_files]
 src_dirs = ["static/images"]
 src_extensions = [".jpg", ".jpeg", ".png", ".gif", ".webp"]
