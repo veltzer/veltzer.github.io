@@ -10,7 +10,7 @@ read it.
 
 - **Generator.** [rssite](https://github.com/veltzer/rssite), a static site
   generator I wrote in Rust, renders the Markdown posts and the Tera templates
-  in both languages, along with the feeds, the sitemap and the search index.
+  in all four languages, along with the feeds, the sitemap and the search index.
 - **Build.** [rsconstruct](https://github.com/veltzer/rsconstruct), my build
   tool, runs rssite together with the checks: the HTML is validated, the
   JavaScript, CSS, Python and shell are linted, the blog is spellchecked in

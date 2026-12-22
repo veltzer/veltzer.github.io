@@ -8,7 +8,7 @@ title = "קולופון"
 Pages תחת `veltzer.org`; שום דבר לא רץ על שרת בזמן שאתם קוראים.
 
 - **מחולל.** [rssite](https://github.com/veltzer/rssite), מחולל אתרים סטטיים
-  שכתבתי בראסט, מרנדר את הפוסטים ב־Markdown ואת תבניות ה־Tera בשתי השפות,
+  שכתבתי בראסט, מרנדר את הפוסטים ב־Markdown ואת תבניות ה־Tera בארבע השפות,
   וגם את הפידים, את מפת האתר ואת אינדקס החיפוש.
 - **בנייה.** [rsconstruct](https://github.com/veltzer/rsconstruct), כלי הבנייה
   שלי, מריץ את rssite יחד עם הבדיקות: ה־HTML עובר אימות, קוד ה־JavaScript,
