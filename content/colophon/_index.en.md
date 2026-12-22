@@ -14,7 +14,7 @@ read it.
 - **Build.** [rsconstruct](https://github.com/veltzer/rsconstruct), my build
   tool, runs rssite together with the checks: the HTML is validated, the
   JavaScript, CSS, Python and shell are linted, the blog is spellchecked in
-  English and in Hebrew, and the media data is checked against its sources.
+  all four languages, and the media data is checked against its sources.
   It rebuilds only what changed, and GitHub Actions runs it on every push.
 - **Design.** The colours, fonts and themes come from a set of design tokens
   shared with my teaching sites.

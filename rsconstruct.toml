@@ -2,7 +2,7 @@
 # libfribidi0 and fonts-liberation: the post share cards (make_post_cards.py)
 # lay Hebrew out right to left through Pillow, whose wheel loads fribidi from
 # the system, and set it in Liberation Sans.
-system = ["libxml2-utils", "aspell", "aspell-en", "aspell-he", "libfribidi0", "fonts-liberation"]
+system = ["libxml2-utils", "aspell", "aspell-en", "aspell-he", "aspell-ru", "aspell-fr", "libfribidi0", "fonts-liberation"]
 # rssite renders the site (crates.io, cargo install).
 cargo = ["rssite"]
 
@@ -225,7 +225,7 @@ command = "scripts/check_hebrew.py"
 src_dirs = ["_site/he"]
 src_extensions = [".xml"]
 batch = true
-# The two spellchecks read the compiled dictionaries, so those are their
+# The spellchecks read the compiled dictionaries, so those are their
 # inputs: rsconstruct then builds a dictionary before the check that reads it.
 # With the word list as the input instead, a build that added a word ran the
 # check against the old dictionary and failed on the word just added.
@@ -249,6 +249,26 @@ command = "scripts/spellcheck_en.sh"
 src_dirs = ["content/blog"]
 src_extensions = [".en.md"]
 dep_inputs = ["out/aspell/.aspell.en.rws"]
+[processor.generator.generic.aspell_ru_dict]
+command = "scripts/build_ru_dict.sh"
+src_files = [".aspell.ru.txt"]
+output_dir = "out/aspell"
+output_extension = "rws"
+[processor.checker.script.spellcheck_ru]
+command = "scripts/spellcheck_ru.sh"
+src_dirs = ["content/blog"]
+src_extensions = [".ru.md"]
+dep_inputs = ["out/aspell/.aspell.ru.rws"]
+[processor.generator.generic.aspell_fr_dict]
+command = "scripts/build_fr_dict.sh"
+src_files = [".aspell.fr.txt"]
+output_dir = "out/aspell"
+output_extension = "rws"
+[processor.checker.script.spellcheck_fr]
+command = "scripts/spellcheck_fr.sh"
+src_dirs = ["content/blog"]
+src_extensions = [".fr.md"]
+dep_inputs = ["out/aspell/.aspell.fr.rws"]
 
 [pages]
 dir = "_site"

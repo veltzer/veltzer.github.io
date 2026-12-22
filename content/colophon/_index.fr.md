@@ -15,7 +15,7 @@ serveur pendant que vous lisez.
 - **Construction.** [rsconstruct](https://github.com/veltzer/rsconstruct), mon
   outil de construction, lance rssite avec les vérifications : le HTML est
   validé, le JavaScript, le CSS, le Python et le shell passent par des
-  linters, et l'orthographe du blog est vérifiée en anglais et en hébreu. Il
+  linters, et l'orthographe du blog est vérifiée dans les quatre langues. Il
   ne reconstruit que ce qui a changé, et GitHub Actions le lance à chaque
   push.
 - **Design.** Les couleurs, les polices et les thèmes viennent d'un ensemble

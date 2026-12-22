@@ -48,7 +48,7 @@ Un économiste objectera que tout a un coût d'opportunité : l'argent dépensé
 
 Techniquement, oui, mais la taille du coût compte. Pensez à Isaac Newton. Il a passé deux ans environ chez lui à attendre la fin de la peste et en est revenu avec la gravitation et le calcul infinitésimal. Le coût d'opportunité, c'était quelques années du temps d'un seul homme ; le gain, une nouvelle compréhension de l'univers. Face à ce gain, le coût est une erreur d'arrondi.
 
-Quand le coût est minuscule et le gain énorme, insister sur le mot "compromis" n'apporte aucun éclairage. Cela cache le fait le plus important : certains changements valent écrasamment la peine d'être faits.
+Quand le coût est minuscule et le gain énorme, insister sur le mot "compromis" n'apporte aucun éclairage. Cela cache le fait le plus important : certains changements valent très largement la peine d'être faits.
 
 ## Mais on ne le sait qu'après coup
 

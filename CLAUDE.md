@@ -3,7 +3,7 @@
 ## Project Overview
 
 Mark Veltzer's personal website hosted on GitHub Pages at veltzer.org (CNAME). Combines a
-bilingual blog (English + Hebrew) and media consumption tracker.
+blog in four languages (English, Hebrew, Russian, French) and media consumption tracker.
 The public Google Calendar page and its API key were removed on 2026-11-25.
 The chess game viewer was removed on 2026-11-20: the games are in the myworld app.
 
@@ -24,8 +24,8 @@ The chess game viewer was removed on 2026-11-20: the games are in the myworld ap
   pytest (`tests/`), shellcheck,
   rumdl (`.rumdl.toml` for prose, `.rumdl.content.toml` for `content/`), taplo, yamllint,
   actionlint, xmllint, a JSON lint of the committed `.json` files, an encoding check, a duplicate-image check, an aspell
-  spellcheck of the blog in both languages (`scripts/spellcheck_{en,he}.sh` against
-  the word lists in `.aspell.{en,he}.txt`), and over `data/profiles.yaml` a schema check
+  spellcheck of the blog in all four languages (`scripts/spellcheck_{en,he,ru,fr}.sh` against
+  the word lists in `.aspell.{en,he,ru,fr}.txt`), and over `data/profiles.yaml` a schema check
   (`iyamlschema`), a parse check (`yaml2json`) and the `profiles` check that the
   files `gen_profiles.py` renders from it are up to date. The films and series, and
   their imdb, Wikidata and Rotten Tomatoes checks, live in My World now
@@ -81,7 +81,7 @@ which records the traps that outlived the migration.
 - `tests/` — pytest suite: the data import scripts, the logo generator against the inline logo in `base.html`, the word-vector
   trimmer, `show_card.py`, `import_cv.py`'s phone-line removal, the Hebrew check
   (`check_hebrew.py`) and `gen_profiles.py --check`
-- `.aspell.{en,he}.txt` — the spellcheck word lists; `out/aspell/` holds the compiled
+- `.aspell.{en,he,ru,fr}.txt` — the spellcheck word lists; `out/aspell/` holds the compiled
   dictionaries (gitignored build output)
 - `_site/` — generated output (gitignored, never edit)
 - `doc/` — project notes, decisions and the improvements backlog;
@@ -206,7 +206,7 @@ tags = ["religion", "philosophy", "ethics"]
   shared keys, and the name check fails on a mismatch.
   Translate the `title`, the `description` and the `tags` (see below); `scripts/check_hebrew.py`
   fails the build when one is left in English. Add the `.ru.md` and the `.fr.md`
-  the same way (nothing checks their text for leftover English yet). Do not add a
+  the same way (nothing checks their text for leftover English yet; they are spellchecked). Do not add a
   `lang` key; rssite reads it from the suffix (`.en` / `.he` / `.ru` / `.fr`; a file
   with none of them is an error).
   The language switcher renders itself from the `translations` rssite hands every

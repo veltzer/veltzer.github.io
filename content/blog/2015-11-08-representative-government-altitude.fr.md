@@ -42,6 +42,6 @@ Dans un système qui trancherait de nombreuses questions séparées, les allianc
 
 ## Le point de fond
 
-L'objection n'est pas que les représentants font mal leur travail. C'est que le travail, tel qu'il est constitué, les oblige à parler à un niveau de généralité où la pensée soignée est un handicap. Un politicien qui accorderait à l'immigration le traitement nuancé qu'elle mérite serait moins élisible qu'un autre qui ne le ferait pas, et la différence serait visible dans les sondages en une semaine.
+L'objection n'est pas que les représentants font mal leur travail. C'est que le travail, tel qu'il est constitué, les oblige à parler à un niveau de généralité où la pensée soignée est un handicap. Un politicien qui accorderait à l'immigration le traitement nuancé qu'elle mérite serait moins éligible qu'un autre qui ne le ferait pas, et la différence serait visible dans les sondages en une semaine.
 
 Ce n'est pas un problème qu'on règle en élisant de meilleures personnes. On le règle en changeant ce qu'on demande à l'électorat.

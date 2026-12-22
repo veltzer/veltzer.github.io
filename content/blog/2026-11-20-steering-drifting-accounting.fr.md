@@ -115,7 +115,7 @@ perdent. Ce que nous ne savons pas faire, c'est piloter sur les problèmes lents
 emmêlés de valeurs. Ce sont justement ceux qui comptent le plus.
 
 Le troc que je devinais est donc réel, et il a une forme. Nous avons gardé la capacité de
-piloter dans le petit et l'avons abandonnée dans le grand. Les parties ramment dur, chacune
+piloter dans le petit et l'avons abandonnée dans le grand. Les parties rament dur, chacune
 dans sa direction, et l'ensemble flotte.
 
 Je ne reviendrais pas sur ces échanges. La séparation des pouvoirs, les tribunaux
