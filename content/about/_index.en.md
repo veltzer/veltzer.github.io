@@ -15,7 +15,7 @@ published on this site under [Syllabi](/teaching-syllabi/) and [Slides](/teachin
 
 Outside work I read and listen a great deal and play chess. The
 [blog](/en/blog/) is where the longer writing lands, in
-English and in Hebrew, on programming, mathematics, religion and philosophy.
+English, Hebrew, Russian and French, on programming, mathematics, religion and philosophy.
 
 My [CV](/cv/mark-veltzer-cv.en.pdf) is here as a PDF (also [in Hebrew](/cv/mark-veltzer-cv.he.pdf)).
 

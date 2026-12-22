@@ -15,9 +15,9 @@ de mes supports de cours est publiée sur ce site sous
 [Programmes de cours](/teaching-syllabi/) et [Diapositives](/teaching-slides/).
 
 En dehors du travail, je lis et j'écoute beaucoup, et je joue aux échecs. Le
-[blog](/fr/blog/) accueille les textes plus longs, écrits en anglais et en
-hébreu, sur la programmation, les mathématiques, la religion et la
-philosophie ; on les trouve ici en traduction française.
+[blog](/fr/blog/) accueille les textes plus longs, en anglais, en hébreu, en
+russe et en français, sur la programmation, les mathématiques, la religion
+et la philosophie.
 
 Mon [CV](/cv/mark-veltzer-cv.en.pdf) est disponible en PDF (en anglais ; il existe aussi [en hébreu](/cv/mark-veltzer-cv.he.pdf)).
 

@@ -1,5 +1,5 @@
 +++
-description = "Essays by Mark Veltzer on programming, Linux, philosophy, religion, politics and economics, written since 2010 in English and Hebrew."
+description = "Essays by Mark Veltzer on programming, Linux, philosophy, religion, politics and economics, written since 2010, in English, Hebrew, Russian and French."
 generate_feeds = true
 page_template = "page.html"
 paginate_by = 10

@@ -1,5 +1,5 @@
 +++
-description = "Les essais de Mark Veltzer sur la programmation, Linux, la philosophie, la religion, la politique et l'économie, écrits depuis 2010 en anglais et en hébreu, traduits en français."
+description = "Les essais de Mark Veltzer sur la programmation, Linux, la philosophie, la religion, la politique et l'économie, écrits depuis 2010, en anglais, en hébreu, en russe et en français."
 generate_feeds = true
 page_template = "page.html"
 paginate_by = 10
