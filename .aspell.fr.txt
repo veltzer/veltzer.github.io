@@ -2347,3 +2347,10 @@ zakât
 évitabilité
 évolutivement
 invariance
+Bazel
+Buck
+JavaScript
+Rust
+linting
+minification
+npm
