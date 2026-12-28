@@ -110,21 +110,6 @@ version is the one it and `static/blog-search.js` implement. A manual step,
 and the output is committed; the browser builds the post vectors itself, so
 rerun it only for a new release or once new posts have brought many new words.
 
-## Image Modules
-
-### `scripts/image_standard.py`
-
-One place that decides how large an image in `static/images/` may be
-(`800x384>`, JPEG, EXIF stripped) and the `normalise()` function images are saved through. The numbers were derived from the card geometry of the data
-collection app (removed 2026-11-23); the module docstring explains the arithmetic.
-
-### `scripts/normalise_images.py`
-
-Brings every existing image in `static/images/` down to that standard, for
-files that predate `image_standard.py` or were added by hand. Reports what
-would change by default; `--apply` does it. Idempotent: images already within
-the box are skipped.
-
 ## Spellcheck Scripts
 
 ### `scripts/build_en_dict.sh`, `scripts/build_he_dict.sh`

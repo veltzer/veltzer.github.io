@@ -151,10 +151,8 @@ a:hover { text-decoration: underline; }
   align-items: center;
 }
 
-// Controls: the header's theme select and every button and select
-// drawn as one (.control) share one look.
-.site-select,
-.control {
+// Controls: the header's theme select and the language menu's summary.
+.site-select {
   background: var(--bg);
   color: var(--text-primary);
   border: 1px solid var(--border);
@@ -165,13 +163,8 @@ a:hover { text-decoration: underline; }
   cursor: pointer;
   transition: border-color var(--transition);
 }
-.control { padding: 0.25rem 0.6rem; white-space: nowrap; }
-.site-select:hover,
-.control:hover { border-color: var(--accent); }
-.site-select:focus-visible,
-.control:focus-visible,
-.chip:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
-input[type="checkbox"] { accent-color: var(--accent); }
+.site-select:hover { border-color: var(--accent); }
+.site-select:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
 
 // The header's language menu: a <details> whose summary looks like the theme
 // select beside it (.site-select, plus a caret) and whose panel drops the
@@ -324,26 +317,6 @@ h3 { font-size: 1.1rem; margin: 1.8rem 0 0.5rem; }
 }
 .tag:hover { background: var(--bg-hover); color: var(--accent); }
 
-// A small filled label for a value, such as a rating.
-.badge {
-  display: inline-block;
-  background: var(--accent);
-  color: var(--bg);
-  border-radius: var(--radius-pill);
-  padding: 0.05rem 0.55rem;
-  font-size: 0.8rem;
-  font-weight: 600;
-}
-
-// An error message box.
-.notice-error {
-  background: var(--danger-dim);
-  color: var(--danger);
-  border: 1px solid var(--danger);
-  border-radius: var(--radius-sm);
-  padding: 0.75rem 1rem;
-}
-
 // Blog index: post list plus the archive-stats sidebar. Wider than
 // .site-main's reading column because it carries two columns; the post column
 // is still capped at the reading measure so the prose width does not change.
@@ -487,8 +460,7 @@ pre code { background: none; padding: 0; border: 0; }
 // accent, keywords and types bold, names of functions and of tags apart.
 //
 // The scope names are also ordinary words, and some are classes of this site
-// (`keyword control` met .control, the button look; `meta tag` met .tag, the
-// chip), so every scope span is first returned to plain text. The rules after
+// (`meta tag` met .tag, the chip), so every scope span is first returned to plain text. The rules after
 // it say `span.` to outrank that reset.
 //
 // Each colour is the token mixed a third of the way to the text colour: the

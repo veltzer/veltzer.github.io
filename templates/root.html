@@ -32,7 +32,9 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 {% include "person_jsonld.html" %}
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="{{ get_url(path='favicon.ico') }}" sizes="16x16 32x32 48x48">
+<link rel="icon" href="{{ get_url(path='favicon.svg') }}" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{{ get_url(path='apple-touch-icon.png') }}">
 <link rel="stylesheet" href="{{ get_url(path='shared-themes/fonts.css') }}">
 <link rel="stylesheet" href="{{ get_url(path='shared-themes/themes.css') }}">
 <link rel="stylesheet" href="{{ get_url(path='style.css') }}">

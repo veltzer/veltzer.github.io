@@ -3,8 +3,8 @@
 """Copy every blog post to ~/insync/for_ai/blog, for AI agents that read Google Drive.
 
 Insync syncs ~/insync to Google Drive, so the posts become readable there by
-any agent with access to the Drive. Only the posts are copied: the English and
-Hebrew sources from content/blog/, as they are, front matter included (the
+any agent with access to the Drive. Only the posts are copied: the sources in
+every language from content/blog/, as they are, front matter included (the
 title, date and tags are useful context for a reader that is not a browser).
 The section's own _index files are not posts and are left out.
 

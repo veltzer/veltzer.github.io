@@ -48,7 +48,7 @@ LANGUAGES = ["en", "he", "ru", "fr"]
 
 # The release's vectors are keyed by its tokenizer, so this one must be the
 # same: tokenize() in the embeddings repo's scripts/common.py, copied, and
-# checked against the release manifest's tokenizer_version. normalize() in
+# checked against the release manifest's tokenizer_version. tokenize() in
 # static/blog-search.js is the third copy.
 TOKENIZER_VERSION = 1
 _WORD = re.compile(r"[^\W\d_]+(?:['\"][^\W\d_]+)*")

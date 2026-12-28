@@ -204,20 +204,24 @@ def inspect_all(http: Session, pages: list[str], cache: dict[str, str]):
     """
     today = local_today().isoformat()
     by_page = {}
+    pool = ThreadPoolExecutor(max_workers=WORKERS)
     try:
-        with ThreadPoolExecutor(max_workers=WORKERS) as pool:
-            futures = {pool.submit(inspect, http, page): page for page in pages}
-            for done, future in enumerate(as_completed(futures), 1):
-                page = futures[future]
-                indexed, state = future.result()
-                if indexed:
-                    cache[page] = today
-                else:
-                    by_page[page] = state
-                if done % 20 == 0 or done == len(pages):
-                    save_cache(cache)
-                    print(f"\rinspected {done} of {len(pages)}", end="", file=sys.stderr, flush=True)
+        futures = {pool.submit(inspect, http, page): page for page in pages}
+        for done, future in enumerate(as_completed(futures), 1):
+            page = futures[future]
+            indexed, state = future.result()
+            if indexed:
+                cache[page] = today
+            else:
+                by_page[page] = state
+            if done % 20 == 0 or done == len(pages):
+                save_cache(cache)
+                print(f"\rinspected {done} of {len(pages)}", end="", file=sys.stderr, flush=True)
     finally:
+        # A request Google refused (a spent quota, a lost login) ends the run
+        # through future.result(): the inspections still queued would each be
+        # refused the same way, so they are dropped, not sent.
+        pool.shutdown(wait=True, cancel_futures=True)
         # A failed request ends the run; the answers since the last save
         # were paid for all the same.
         if pages:
@@ -236,8 +240,11 @@ def main() -> int:
     args = parser.parse_args()
 
     http = session(args.project)
-    listed = sitemap_urls()
-    shown = shown_pages(http, args.days)
+    try:
+        listed = sitemap_urls()
+        shown = shown_pages(http, args.days)
+    except requests.RequestException as error:
+        sys.exit(f"could not ask for the sitemap or the search appearances: {error}")
     cache = load_cache(args.max_age)
     not_shown = [page for page in listed if page not in shown]
     unsettled = [page for page in not_shown if page not in cache]

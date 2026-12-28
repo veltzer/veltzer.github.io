@@ -36,7 +36,7 @@ args = ["--Werror"]
 # edited post rebuilds only the files that list it and other processors can
 # write into _site/ beside rssite's files. rssite also writes the feeds, the
 # sitemap and the archive stats, and reads
-# the commit for the footer itself (its git files are page sources).
+# the commit for the colophon itself (its git files are that page's sources).
 [processor.mass_generator.generic.site]
 command = "rssite"
 args = ["build"]
@@ -91,6 +91,16 @@ dep_inputs = [
     "scripts/import_cv.py",
     "templates/base.html",
     "static/favicon.svg",
+    # test_gen_profiles.py renders the YAML and compares the committed files.
+    "scripts/gen_profiles.py",
+    "data/profiles.yaml",
+    "data/identity.toml",
+    "content/about/_index.en.md",
+    "content/about/_index.he.md",
+    "content/about/_index.ru.md",
+    "content/about/_index.fr.md",
+    # test_show_card.py reads base_url.
+    "rssite.toml",
 ]
 [analyzer.markdown]
 

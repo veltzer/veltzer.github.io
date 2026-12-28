@@ -28,11 +28,13 @@ for file in "$@"; do
 	# The front matter's `slug = "..."` line is skipped: a slug is an
 	# identifier (lowercase, no apostrophes), not prose, so "christianity"
 	# there is not a misspelling. Titles and descriptions are still checked.
+	# --mode=markdown: code blocks, inline code and link targets are not
+	# prose and are not checked.
 	misspelled=$(grep -v '^slug = ' "${file}" |
 		aspell --lang=en --encoding=utf-8 \
 		--dict-dir="${dict_dir}" \
 		--add-extra-dicts=.aspell.en.rws \
-		list |
+		--mode=markdown list |
 		{ LC_ALL=C.UTF-8 grep -Pv '[^\x00-\xFF]' || true; } |
 		LC_ALL=C sort -u)
 	if [[ -n "${misspelled}" ]]; then

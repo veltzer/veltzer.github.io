@@ -43,12 +43,12 @@ title = "האתר האישי של מארק ולצר"
 # The name as Hebrew writes it: the author of every entry of the Hebrew
 # feeds and of the Hebrew posts' structured data.
 author = "מארק ולצר"
-description = "מארק ולצר – מהנדס תוכנה מישראל. בלוג על תכנות, לינוקס ופילוסופיה, לצד משחקי שחמט, המלצות מדיה וחומרי הוראה."
+description = "מארק ולצר – מהנדס תוכנה מישראל. בלוג על תכנות, לינוקס ופילוסופיה, לצד חומרי הוראה."
 generate_feeds = true
 
-# Russian, being translated: every page of the site exists, but only part of
-# the blog does so far (doc/TRANSLATION.md). Dates are "2 сентября 2026": the
-# month names in i18n/ru.toml are the genitive forms a date takes.
+# Russian, the third language (2026-11-21, doc/TRANSLATION.md). Dates are
+# "2 сентября 2026": the month names in i18n/ru.toml are the genitive forms a
+# date takes.
 [[languages]]
 code = "ru"
 name = "Русский"
@@ -58,7 +58,7 @@ date_format = "%-d %b %Y"
 date_format_long = "%-d %B %Y"
 title = "Личный сайт Марка Вельцера"
 author = "Марк Вельцер"
-description = "Марк Вельцер – инженер-программист из Израиля. Блог о программировании, Linux и философии, а также заметки о книгах и фильмах и учебные материалы."
+description = "Марк Вельцер – инженер-программист из Израиля. Блог о программировании, Linux и философии, а также учебные материалы."
 generate_feeds = true
 
 # French, the fourth language (2026-12-01). Dates are "2 sept. 2026" in a
@@ -135,7 +135,7 @@ pagers = false
 # The blog search (static/blog-search.js) reads <lang>/search.json: every
 # post's title, opening text, tags and full text. The full text (content =
 # true) takes the index from ~55 KB gzipped per language to ~800 KB; the page
-# fetches it only when the reader first focuses the search box.
+# fetches it only on the reader's first non-empty query.
 [search]
 enabled = true
 content = true

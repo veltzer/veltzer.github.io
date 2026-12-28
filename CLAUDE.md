@@ -298,7 +298,7 @@ tags = ["religion", "philosophy", "ethics"]
 - The blog index has a search box (`static/blog-search.js`) over rssite's
   `<lang>/search.json` (`[search]` in `rssite.toml`). It indexes titles, opening
   text, tags and the full text (`content = true`, ~800 KB gzipped per language
-  against ~55 KB without it; fetched only on first focus of the box). The box links as `/en/blog/?q=…`.
+  against ~55 KB without it; fetched only on the first non-empty query). The box links as `/en/blog/?q=…`.
   It has three modes: `simple` (substring over titles, opening text and tags),
   `full` (the full text too) and `semantic` (posts ranked by meaning, through
   the word vectors in `static/data/vectors/`, which `scripts/make_word_vectors.py`
@@ -318,11 +318,11 @@ tags = ["religion", "philosophy", "ethics"]
   generated or committed.
 - **The profile block on the About page is generated — do not hand-edit it.** It
   lives in `data/profiles.yaml` and is rendered by `scripts/gen_profiles.py`
-  into `content/about/_index.{en,he,ru}.md`. The YAML holds
+  into `content/about/_index.{en,he,ru,fr}.md`. The YAML holds
   the whole shared block, not just links: `contact` (the email line), `intro`,
   `groups` (the links), and `extras` (the top-committers line, the GitHub stats
-  badge, the view counter). Every one carries `_en`, `_he` and `_ru` text so `/he/about/`
-  and `/ru/about/` are real translated pages. Only the region between the
+  badge, the view counter). Every one carries `_en`, `_he`, `_ru` and `_fr` text so `/he/about/`,
+  `/ru/about/` and `/fr/about/` are real translated pages. Only the region between the
   `<!-- BEGIN generated profiles -->` markers is replaced, so the hand-written prose
   above it survives. Edit the YAML, run the script, commit. The build does not
   write the generated content, it checks it: the `profiles` processor runs

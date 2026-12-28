@@ -83,10 +83,11 @@ came later) and the built page.
   2x the rendered card, took **22 MB to 11 MB across 243 files** with no code changes at
   all: same filenames, same extension, same `<img>` tags.
 
-  The standard now lives in `scripts/image_standard.py` and is enforced on save by all
+  The standard then lived in `scripts/image_standard.py` (deleted 2026-12-29, with
+  `normalise_images.py`, once the images had moved to My World) and was enforced on save by all
   three fetch paths (`image_picker.pick_image`, `fetch_audiocourse_images.download`,
   `poster_utils.download_image`), so nothing oversized can arrive again.
-  `scripts/normalise_images.py` is the one-off pass for anything added by hand or by a
+  `scripts/normalise_images.py` was the one-off pass for anything added by hand or by a
   contributor without ImageMagick. `-strip` is part of the standard for privacy as much
   as weight: museum images come from phone photos whose EXIF can carry GPS.
 

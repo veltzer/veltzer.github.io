@@ -14,8 +14,10 @@ concerts and museums on 2026-11-23, as the film and series posters
 ## Uniform Display
 
 The data collection app that showed card images in a fixed 2:1 box was
-removed on 2026-11-23 (what it showed lives in My World, myworld.stream);
-`scripts/image_standard.py` still sizes images to its card geometry.
+removed on 2026-11-23 (what it showed lives in My World, myworld.stream).
+The scripts that sized images to its card geometry (`image_standard.py`,
+`normalise_images.py`) went on 2026-12-29: the only image left for them was
+the portrait, which they would have shrunk.
 
 ## Alternatives to Storing Images in Git
 

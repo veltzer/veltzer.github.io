@@ -33,7 +33,6 @@ import sys
 import urllib.error
 import urllib.request
 from pathlib import Path
-from typing import Any
 
 import yaml
 
@@ -98,7 +97,7 @@ def request(url: str, method: str):
         return None, str(getattr(error, "reason", error))
 
 
-def check(link: dict[str, Any]):
+def check(link: tuple[str, str]):
     """Classify one link as ok, blocked or broken.
 
     HEAD first because it avoids downloading the page, then GET on anything that

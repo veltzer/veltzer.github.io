@@ -1,10 +1,10 @@
 {% extends "base.html" %}
 {#- A section that names the subject in its own title stands alone -- "About
-    Mark Veltzer &middot; Mark Veltzer's personal site" says the name twice and
+    Mark Veltzer &middot; Mark Veltzer's personal site" says the name twice (in every language: Veltzer, ולצר, Вельцер) and
     pushes the useful half past where a search result truncates. Sections whose
     title is a bare label ("Blog", "Media") still get the site name appended,
     because on their own they identify nothing. -#}
-{% block title %}{% if "Veltzer" in section.title or "ולצר" in section.title %}{{ section.title }}{% else %}{{ section.title }} &middot; {{ language.title }}{% endif %}{% endblock %}
+{% block title %}{% if "Veltzer" in section.title or "ולצר" in section.title or "Вельцер" in section.title %}{{ section.title }}{% else %}{{ section.title }} &middot; {{ language.title }}{% endif %}{% endblock %}
 {% block content %}
 <h1>{{ section.title }}</h1>
 {{ section.content | safe }}
