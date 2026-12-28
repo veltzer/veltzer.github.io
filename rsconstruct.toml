@@ -94,7 +94,6 @@ dep_inputs = [
 ]
 [analyzer.markdown]
 
-[analyzer.tera]
 # ─── data ────────────────────────────────────────────────────────────────────
 # data/profiles.yaml is the source of truth for the profile block: the About
 # page in every language, data/identity.toml (the Person JSON-LD's sameAs)
