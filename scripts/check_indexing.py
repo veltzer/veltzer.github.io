@@ -39,6 +39,7 @@ import json
 import re
 import subprocess
 import sys
+import time
 import tomllib
 import urllib.parse
 from collections import defaultdict
@@ -108,25 +109,34 @@ def session(project: str | None) -> Session:
 def post(http: Session, url: str, body: dict[str, Any]):
     """POST json and return the decoded answer, or exit with Google's reason.
 
-    A request that times out or loses its connection is tried RETRIES times
-    in all: one inspection in a few hundred stalls (seen 2026-11-20, a read
-    timeout after 60 seconds), and the next attempt answers.
+    A request that times out, loses its connection or gets a server error
+    (5xx) is tried RETRIES times in all: one inspection in a few hundred
+    stalls (seen 2026-11-20, a read timeout after 60 seconds) or is answered
+    "500 Internal error encountered" (seen 2026-12-29, which ended a run
+    after 40 pages), and the next attempt answers.
     """
-    for _ in range(RETRIES - 1):
+    response = None
+    for attempt in range(1, RETRIES + 1):
+        if attempt > 1:
+            time.sleep(attempt)
         try:
             response = http.post(url, json=body, timeout=TIMEOUT)
-            break
-        except (requests.Timeout, requests.ConnectionError):
+        except (requests.Timeout, requests.ConnectionError) as error:
+            if attempt == RETRIES:
+                sys.exit(f"no answer from {url} in {RETRIES} attempts: {error}")
             continue
-    else:
-        # the last attempt: its failure is the answer
-        response = http.post(url, json=body, timeout=TIMEOUT)
+        if response.status_code < 500:
+            break
+    if response is None:
+        sys.exit(f"no answer from {url}")
     if response.status_code != 200:
         try:
             message = response.json()["error"]["message"]
         except (ValueError, KeyError):
             message = response.text[:300]
-        sys.exit(f"{response.status_code} from {url}\n{message}\n\nSee the docstring for the one-time login.")
+        # Only a refused login or permission is answered by logging in again.
+        hint = "\n\nSee the docstring for the one-time login." if response.status_code in (401, 403) else ""
+        sys.exit(f"{response.status_code} from {url}\n{message}{hint}")
     return response.json()
 
 
