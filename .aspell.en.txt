@@ -1960,3 +1960,8 @@ Bazel
 checksums
 linter
 PGPF
+Anthropic
+oppositeness
+Sapir
+Whorf
+Whorf's
