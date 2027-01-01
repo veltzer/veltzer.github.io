@@ -2363,3 +2363,5 @@ Anthropic
 Hopis
 Sapir
 Whorf
+Krauss
+Lawrence
